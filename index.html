@@ -1,0 +1,3775 @@
+<!doctype html>
+<html
+  lang="en"
+  data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1" />
+    <title>Corridor Design Tokens — Catalogue</title>
+    <meta
+      name="description"
+      content="Reference catalogue for Corridor design tokens: colors, typography, spacing, components and where to use what. Machine-readable token reference at ../../sass/corridor/DESIGN_TOKENS.md; embedded JSON spec at #corridor-design-spec." />
+    <!-- AI / MCP: full token reference lives at src/assets/sass/corridor/DESIGN_TOKENS.md. This page also embeds a JSON spec (#corridor-design-spec). -->
+    <link
+      rel="alternate"
+      type="text/markdown"
+      href="../../sass/corridor/DESIGN_TOKENS.md"
+      title="Corridor Design Tokens — reference" />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet" />
+    <style>
+      /* ============================================================
+         1. DESIGN TOKENS — mirror of the SCSS generator
+         primitives -> semantic (light) -> semantic (dark)
+         Source of truth: src/assets/sass/corridor/_design-*.scss
+         ============================================================ */
+      :root {
+        /* ---- Font families ---- */
+        --font-family-primary: 'DM Sans', sans-serif;
+        --font-family-secondary: 'Inter', sans-serif;
+        --font-weight-normal: 400;
+        --font-weight-semibold: 600;
+
+        /* ---- Primitives (DO NOT use directly in app code) ---- */
+        --dodger-blue-50: rgb(240 247 255);
+        --dodger-blue-100: rgb(224 239 254);
+        --dodger-blue-400: rgb(54 168 250);
+        --dodger-blue-500: rgb(12 140 233);
+        --dodger-blue-600: rgb(0 111 201);
+        --dodger-blue-700: rgb(2 87 162);
+        --dodger-blue-950: rgb(5 25 46);
+
+        --purple-50: rgb(250 245 255);
+        --purple-100: rgb(243 232 255);
+        --purple-400: rgb(192 132 252);
+        --purple-500: rgb(168 85 247);
+        --purple-600: rgb(147 51 234);
+        --purple-700: rgb(126 34 206);
+
+        --pink-50: rgb(253 242 248);
+        --pink-100: rgb(252 231 243);
+        --pink-400: rgb(244 114 182);
+        --pink-500: rgb(236 72 153);
+        --pink-600: rgb(219 39 119);
+        --pink-700: rgb(190 24 93);
+
+        --indigo-50: rgb(238 242 255);
+        --indigo-100: rgb(224 231 255);
+        --indigo-400: rgb(129 140 248);
+        --indigo-500: rgb(99 102 241);
+        --indigo-600: rgb(79 70 229);
+        --indigo-700: rgb(67 56 202);
+
+        --orange-50: rgb(255 247 237);
+        --orange-100: rgb(255 237 213);
+        --orange-400: rgb(251 146 60);
+        --orange-500: rgb(249 115 22);
+        --orange-600: rgb(234 88 12);
+        --orange-700: rgb(194 65 12);
+
+        --amber-50: rgb(252 251 234);
+        --amber-100: rgb(250 246 199);
+        --amber-400: rgb(234 195 37);
+        --amber-500: rgb(210 165 23);
+        --amber-600: rgb(188 133 18);
+        --amber-700: rgb(150 96 18);
+        --amber-800: rgb(125 77 22);
+
+        --lime-50: rgb(247 254 231);
+        --lime-100: rgb(236 252 203);
+        --lime-400: rgb(163 230 53);
+        --lime-500: rgb(132 204 22);
+        --lime-600: rgb(101 163 13);
+        --lime-700: rgb(77 124 15);
+
+        --emerald-50: rgb(236 253 245);
+        --emerald-100: rgb(209 250 229);
+        --emerald-400: rgb(52 211 153);
+        --emerald-500: rgb(16 185 129);
+        --emerald-700: rgb(4 120 87);
+        --emerald-800: rgb(6 95 70);
+
+        --teal-50: rgb(240 253 250);
+        --teal-100: rgb(204 251 241);
+        --teal-400: rgb(45 212 191);
+        --teal-500: rgb(20 184 166);
+        --teal-600: rgb(13 148 136);
+        --teal-700: rgb(15 118 110);
+        --teal-800: rgb(17 94 89);
+
+        --prelude-50: rgb(251 248 252);
+        --prelude-100: rgb(244 239 248);
+        --prelude-400: rgb(205 180 219);
+        --prelude-500: rgb(175 136 196);
+        --prelude-600: rgb(153 109 176);
+        --prelude-700: rgb(131 88 152);
+        --prelude-800: rgb(110 76 125);
+
+        --cyan-50: rgb(236 253 255);
+        --cyan-100: rgb(207 248 254);
+        --cyan-400: rgb(34 203 238);
+        --cyan-500: rgb(6 174 212);
+        --cyan-600: rgb(8 138 178);
+        --cyan-700: rgb(14 111 144);
+
+        --fuchsia-50: rgb(253 244 255);
+        --fuchsia-100: rgb(243 232 255);
+        --fuchsia-400: rgb(192 132 252);
+        --fuchsia-500: rgb(168 85 247);
+        --fuchsia-600: rgb(147 51 234);
+        --fuchsia-700: rgb(126 34 206);
+
+        --fuchsia-blue-50: rgb(249 247 252);
+        --fuchsia-blue-100: rgb(243 238 249);
+        --fuchsia-blue-300: rgb(211 191 232);
+        --fuchsia-blue-400: rgb(211 191 232);
+        --fuchsia-blue-500: rgb(155 111 198);
+        --fuchsia-blue-600: rgb(131 83 173);
+        --fuchsia-blue-700: rgb(105 64 139);
+        --fuchsia-blue-800: rgb(88 54 114);
+        --fuchsia-blue-950: rgb(44 22 60);
+
+        --red-50: rgb(254 242 242);
+        --red-100: rgb(254 226 226);
+        --red-400: rgb(248 113 113);
+        --red-600: rgb(220 38 38);
+        --red-700: rgb(185 28 28);
+        --red-800: rgb(153 27 27);
+
+        --gray-0: rgb(255 255 255);
+        --gray-50: rgb(249 250 251);
+        --gray-100: rgb(243 244 246);
+        --gray-200: rgb(229 231 235);
+        --gray-300: rgb(209 213 219);
+        --gray-400: rgb(156 163 175);
+        --gray-500: rgb(107 114 128);
+        --gray-600: rgb(75 85 99);
+        --gray-700: rgb(55 65 81);
+        --gray-800: rgb(31 41 55);
+        --gray-900: rgb(17 24 39);
+        --gray-950: rgb(3 7 18);
+
+        --neutral-50: rgb(250 250 250);
+        --neutral-100: rgb(245 245 245);
+        --neutral-200: rgb(229 229 229);
+        --neutral-400: rgb(163 163 163);
+        --neutral-600: rgb(82 82 82);
+        --neutral-700: rgb(64 64 64);
+        --neutral-800: rgb(38 38 38);
+        --neutral-900: rgb(23 23 23);
+        --neutral-950: rgb(20 20 20);
+
+        /* ---- Semantic tokens — LIGHT ---- */
+        --primary-lowest: var(--dodger-blue-50);
+        --primary-lower: var(--dodger-blue-100);
+        --primary-low: var(--dodger-blue-400);
+        --primary-base: var(--dodger-blue-500);
+        --primary-high: var(--dodger-blue-600);
+        --primary-higher: var(--dodger-blue-700);
+
+        --secondary-lowest: var(--gray-50);
+        --secondary-lower: var(--gray-100);
+        --secondary-low: var(--gray-300);
+        --secondary-base: var(--gray-500);
+        --secondary-high: var(--gray-600);
+        --secondary-higher: var(--gray-700);
+
+        --accent-orange-lowest: var(--orange-50);
+        --accent-orange-lower: var(--orange-100);
+        --accent-orange-low: var(--orange-400);
+        --accent-orange-base: var(--orange-500);
+        --accent-orange-high: var(--orange-600);
+        --accent-orange-higher: var(--orange-700);
+
+        --accent-purple-lowest: var(--purple-50);
+        --accent-purple-lower: var(--purple-100);
+        --accent-purple-low: var(--purple-400);
+        --accent-purple-base: var(--purple-500);
+        --accent-purple-high: var(--purple-600);
+        --accent-purple-higher: var(--purple-700);
+
+        --accent-pink-lowest: var(--pink-50);
+        --accent-pink-lower: var(--pink-100);
+        --accent-pink-low: var(--pink-400);
+        --accent-pink-base: var(--pink-500);
+        --accent-pink-high: var(--pink-600);
+        --accent-pink-higher: var(--pink-700);
+
+        --accent-teal-lowest: var(--teal-50);
+        --accent-teal-lower: var(--teal-100);
+        --accent-teal-low: var(--teal-400);
+        --accent-teal-base: var(--teal-500);
+        --accent-teal-high: var(--teal-600);
+        --accent-teal-higher: var(--teal-700);
+
+        --accent-indigo-lowest: var(--indigo-50);
+        --accent-indigo-lower: var(--indigo-100);
+        --accent-indigo-low: var(--indigo-400);
+        --accent-indigo-base: var(--indigo-500);
+        --accent-indigo-high: var(--indigo-600);
+        --accent-indigo-higher: var(--indigo-700);
+
+        --accent-lime-lowest: var(--lime-50);
+        --accent-lime-lower: var(--lime-100);
+        --accent-lime-low: var(--lime-400);
+        --accent-lime-base: var(--lime-500);
+        --accent-lime-high: var(--lime-600);
+        --accent-lime-higher: var(--lime-700);
+
+        --accent-fuchsia-lowest: var(--fuchsia-50);
+        --accent-fuchsia-lower: var(--fuchsia-100);
+        --accent-fuchsia-low: var(--fuchsia-400);
+        --accent-fuchsia-base: var(--fuchsia-500);
+        --accent-fuchsia-high: var(--fuchsia-600);
+        --accent-fuchsia-higher: var(--fuchsia-700);
+
+        --accent-cyan-lowest: var(--cyan-50);
+        --accent-cyan-lower: var(--cyan-100);
+        --accent-cyan-low: var(--cyan-400);
+        --accent-cyan-base: var(--cyan-500);
+        --accent-cyan-high: var(--cyan-600);
+        --accent-cyan-higher: var(--cyan-700);
+
+        --accent-prelude-lowest: var(--prelude-50);
+        --accent-prelude-lower: var(--prelude-100);
+        --accent-prelude-low: var(--prelude-400);
+        --accent-prelude-base: var(--prelude-500);
+        --accent-prelude-high: var(--prelude-600);
+        --accent-prelude-higher: var(--prelude-700);
+
+        --accent-fuchsia-blue-lowest: var(--fuchsia-blue-50);
+        --accent-fuchsia-blue-lower: var(--fuchsia-blue-100);
+        --accent-fuchsia-blue-low: var(--fuchsia-blue-400);
+        --accent-fuchsia-blue-base: var(--fuchsia-blue-600);
+        --accent-fuchsia-blue-high: var(--fuchsia-blue-700);
+        --accent-fuchsia-blue-higher: var(--fuchsia-blue-800);
+
+        --surface-lowest: var(--gray-0);
+        --surface-low: var(--gray-50);
+        --surface-medium: var(--gray-100);
+        --surface-high: var(--gray-200);
+        --surface-highest: var(--gray-100);
+        --surface-disabled: var(--gray-100);
+        --surface-contrast: var(--gray-900);
+        --surface-static-white: var(--gray-0);
+
+        --text-low: var(--gray-500);
+        --text-medium: var(--gray-800);
+        --text-high: var(--gray-950);
+        --text-disabled: var(--gray-400);
+        --text-contrast: var(--gray-50);
+        --text-static-white: var(--gray-0);
+
+        --icon-low: var(--gray-500);
+        --icon-medium: var(--gray-800);
+        --icon-high: var(--gray-950);
+        --icon-disabled: var(--gray-400);
+        --icon-contrast: var(--gray-50);
+        --icon-static-white: var(--gray-0);
+
+        --outline-lowest: var(--gray-100);
+        --outline-low: var(--gray-200);
+        --outline-medium: var(--gray-300);
+        --outline-high: var(--gray-400);
+        --outline-highest: var(--gray-900);
+
+        --error-lowest: var(--red-50);
+        --error-lower: var(--red-100);
+        --error-low: var(--red-400);
+        --error-base: var(--red-600);
+        --error-high: var(--red-700);
+        --error-highest: var(--red-800);
+
+        --success-lowest: var(--emerald-50);
+        --success-lower: var(--emerald-100);
+        --success-low: var(--emerald-400);
+        --success-base: var(--emerald-500);
+        --success-high: var(--emerald-700);
+        --success-highest: var(--emerald-800);
+
+        --warning-lowest: var(--amber-50);
+        --warning-lower: var(--amber-100);
+        --warning-low: var(--amber-400);
+        --warning-base: var(--amber-500);
+        --warning-high: var(--amber-600);
+        --warning-highest: var(--amber-700);
+
+        /* ---- Spacing scale (Bootstrap spacers) ---- */
+        --c-space-0: 0;
+        --c-space-1: 2px;
+        --c-space-2: 4px;
+        --c-space-3: 6px;
+        --c-space-4: 8px;
+        --c-space-5: 12px;
+        --c-space-6: 16px;
+        --c-space-7: 20px;
+        --c-space-8: 24px;
+        --c-space-9: 32px;
+        --c-space-10: 40px;
+        --c-space-11: 48px;
+        --c-space-12: 56px;
+        --c-space-13: 64px;
+        --c-space-14: 80px;
+
+        /* ---- Type scale ---- */
+        --font-size-display-h1: 64px;
+        --font-size-display-h2: 48px;
+        --font-size-display-h3: 40px;
+        --font-size-display-h4: 32px;
+        --font-size-display-h5: 24px;
+        --font-size-title-h6: 20px;
+        --font-size-title-h7: 16px;
+        --font-size-title-h8: 14px;
+        --font-size-title-h9: 12px;
+        --font-size-body-b1: 24px;
+        --font-size-body-b2: 20px;
+        --font-size-body-b3: 16px;
+        --font-size-body-b4: 14px;
+        --font-size-body-b5: 12px;
+        --font-size-body-b6: 10px;
+      }
+
+      /* ---- Semantic tokens — DARK (reassigns primitives) ---- */
+      [data-theme='dark'] {
+        --primary-lowest: var(--dodger-blue-950);
+        --primary-lower: var(--dodger-blue-600);
+        --primary-low: var(--dodger-blue-500);
+        --primary-base: var(--dodger-blue-400);
+        --primary-high: var(--dodger-blue-100);
+        --primary-higher: var(--dodger-blue-50);
+
+        --secondary-lowest: var(--gray-700);
+        --secondary-lower: var(--gray-600);
+        --secondary-low: var(--gray-500);
+        --secondary-base: var(--gray-400);
+        --secondary-high: var(--gray-100);
+        --secondary-higher: var(--gray-50);
+
+        --accent-purple-lowest: var(--purple-700);
+        --accent-purple-lower: var(--purple-600);
+        --accent-purple-low: var(--purple-500);
+        --accent-purple-base: var(--purple-400);
+        --accent-purple-high: var(--purple-100);
+        --accent-purple-higher: var(--purple-50);
+
+        --accent-pink-lowest: var(--pink-700);
+        --accent-pink-lower: var(--pink-600);
+        --accent-pink-low: var(--pink-500);
+        --accent-pink-base: var(--pink-400);
+        --accent-pink-high: var(--pink-100);
+        --accent-pink-higher: var(--pink-50);
+
+        --accent-teal-lowest: var(--teal-800);
+        --accent-teal-lower: var(--teal-700);
+        --accent-teal-low: var(--teal-600);
+        --accent-teal-base: var(--teal-400);
+        --accent-teal-high: var(--teal-500);
+        --accent-teal-higher: var(--teal-50);
+
+        --accent-indigo-lowest: var(--indigo-700);
+        --accent-indigo-lower: var(--indigo-600);
+        --accent-indigo-low: var(--indigo-500);
+        --accent-indigo-base: var(--indigo-400);
+        --accent-indigo-high: var(--indigo-100);
+        --accent-indigo-higher: var(--indigo-50);
+
+        --accent-lime-lowest: var(--lime-700);
+        --accent-lime-lower: var(--lime-600);
+        --accent-lime-low: var(--lime-500);
+        --accent-lime-base: var(--lime-400);
+        --accent-lime-high: var(--lime-100);
+        --accent-lime-higher: var(--lime-50);
+
+        --accent-fuchsia-lowest: var(--fuchsia-700);
+        --accent-fuchsia-lower: var(--fuchsia-600);
+        --accent-fuchsia-low: var(--fuchsia-500);
+        --accent-fuchsia-base: var(--fuchsia-400);
+        --accent-fuchsia-high: var(--fuchsia-100);
+        --accent-fuchsia-higher: var(--fuchsia-50);
+
+        --accent-cyan-lowest: var(--cyan-700);
+        --accent-cyan-lower: var(--cyan-600);
+        --accent-cyan-low: var(--cyan-500);
+        --accent-cyan-base: var(--cyan-400);
+        --accent-cyan-high: var(--cyan-100);
+        --accent-cyan-higher: var(--cyan-50);
+
+        --accent-prelude-lowest: var(--prelude-800);
+        --accent-prelude-lower: var(--prelude-700);
+        --accent-prelude-low: var(--prelude-500);
+        --accent-prelude-base: var(--prelude-400);
+        --accent-prelude-high: var(--prelude-100);
+        --accent-prelude-higher: var(--prelude-600);
+
+        --accent-fuchsia-blue-lowest: var(--fuchsia-blue-950);
+        --accent-fuchsia-blue-lower: var(--fuchsia-blue-800);
+        --accent-fuchsia-blue-low: var(--fuchsia-blue-600);
+        --accent-fuchsia-blue-base: var(--fuchsia-blue-500);
+        --accent-fuchsia-blue-high: var(--fuchsia-blue-300);
+        --accent-fuchsia-blue-higher: var(--fuchsia-blue-50);
+
+        --surface-lowest: var(--neutral-900);
+        --surface-low: var(--neutral-950);
+        --surface-medium: var(--neutral-800);
+        --surface-high: var(--neutral-700);
+        --surface-highest: var(--neutral-700);
+        --surface-disabled: var(--neutral-800);
+        --surface-contrast: var(--neutral-50);
+        --surface-static-white: var(--gray-0);
+
+        --text-low: var(--neutral-400);
+        --text-medium: var(--neutral-200);
+        --text-high: var(--neutral-50);
+        --text-disabled: var(--neutral-600);
+        --text-contrast: var(--neutral-900);
+        --text-static-white: var(--gray-0);
+
+        --icon-low: var(--neutral-400);
+        --icon-medium: var(--neutral-200);
+        --icon-high: var(--neutral-50);
+        --icon-disabled: var(--neutral-600);
+        --icon-contrast: var(--neutral-900);
+        --icon-static-white: var(--gray-0);
+
+        --outline-lowest: var(--neutral-800);
+        --outline-low: var(--neutral-700);
+        --outline-medium: var(--neutral-600);
+        --outline-high: var(--neutral-400);
+        --outline-highest: var(--neutral-200);
+
+        --error-lowest: var(--red-800);
+        --error-lower: var(--red-700);
+        --error-low: var(--red-600);
+        --error-base: var(--red-400);
+        --error-high: var(--red-100);
+        --error-highest: var(--red-50);
+
+        --success-lowest: var(--emerald-800);
+        --success-lower: var(--emerald-700);
+        --success-low: var(--emerald-500);
+        --success-base: var(--emerald-400);
+        --success-high: var(--emerald-100);
+        --success-highest: var(--emerald-50);
+
+        --warning-lowest: var(--amber-800);
+        --warning-lower: var(--amber-600);
+        --warning-low: var(--amber-500);
+        --warning-base: var(--amber-400);
+        --warning-high: var(--amber-100);
+        --warning-highest: var(--amber-50);
+      }
+
+      /* ============================================================
+         2. PAGE CHROME
+         ============================================================ */
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: var(--font-family-primary);
+        background: var(--surface-low);
+        color: var(--text-high);
+        font-size: 14px;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: var(--primary-high);
+        text-decoration: none;
+      }
+      code,
+      .mono {
+        font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
+        font-size: 0.85em;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 248px 1fr;
+        min-height: 100vh;
+      }
+
+      /* ---- Sidebar ---- */
+      .sidebar {
+        position: sticky;
+        top: 0;
+        align-self: start;
+        height: 100vh;
+        overflow-y: auto;
+        background: var(--surface-lowest);
+        border-right: 1px solid var(--outline-low);
+        padding: var(--c-space-8) var(--c-space-6);
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: var(--c-space-4);
+        margin-bottom: var(--c-space-4);
+      }
+      .brand-mark {
+        width: 28px;
+        height: 28px;
+        border-radius: 7px;
+        background: linear-gradient(135deg, var(--primary-base), var(--accent-fuchsia-blue-base));
+      }
+      .brand-name {
+        font-weight: 700;
+        font-size: 15px;
+        letter-spacing: -0.2px;
+      }
+      .brand-sub {
+        color: var(--text-low);
+        font-size: 11px;
+      }
+      .nav {
+        margin-top: var(--c-space-7);
+        display: flex;
+        flex-direction: column;
+        gap: 1px;
+      }
+      .nav-group-label {
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--text-low);
+        margin: var(--c-space-7) 0 var(--c-space-3);
+        font-weight: 600;
+      }
+      .nav a {
+        display: block;
+        padding: var(--c-space-3) var(--c-space-4);
+        border-radius: 6px;
+        color: var(--text-medium);
+        font-size: 13px;
+        font-weight: 500;
+      }
+      .nav a:hover {
+        background: var(--surface-medium);
+        color: var(--text-high);
+      }
+
+      /* ---- Topbar ---- */
+      .main {
+        min-width: 0;
+      }
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        gap: var(--c-space-6);
+        padding: var(--c-space-5) var(--c-space-10);
+        background: color-mix(in srgb, var(--surface-lowest) 88%, transparent);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--outline-low);
+      }
+      .search {
+        flex: 1;
+        max-width: 420px;
+        position: relative;
+      }
+      .search input {
+        width: 100%;
+        padding: var(--c-space-4) var(--c-space-6);
+        border: 1px solid var(--outline-low);
+        border-radius: 8px;
+        background: var(--surface-low);
+        color: var(--text-high);
+        font-size: 13px;
+        font-family: inherit;
+      }
+      .search input:focus {
+        outline: none;
+        border-color: var(--primary-base);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary-base) 18%, transparent);
+      }
+      .topbar-spacer {
+        flex: 1;
+      }
+      .theme-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--c-space-4);
+        padding: var(--c-space-4) var(--c-space-6);
+        border: 1px solid var(--outline-low);
+        border-radius: 8px;
+        background: var(--surface-low);
+        color: var(--text-high);
+        cursor: pointer;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .theme-toggle:hover {
+        background: var(--surface-medium);
+      }
+
+      .content {
+        padding: var(--c-space-10);
+        max-width: 1180px;
+      }
+
+      /* ---- Section ---- */
+      section {
+        margin-bottom: var(--c-space-14);
+        scroll-margin-top: 80px;
+      }
+      .section-head {
+        margin-bottom: var(--c-space-8);
+      }
+      .section-head h2 {
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: -0.4px;
+        margin: 0 0 var(--c-space-3);
+      }
+      .section-head p {
+        margin: 0;
+        color: var(--text-low);
+        max-width: 70ch;
+      }
+      .subhead {
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--text-low);
+        margin: var(--c-space-9) 0 var(--c-space-5);
+      }
+
+      .hero {
+        background: var(--surface-lowest);
+        border: 1px solid var(--outline-low);
+        border-radius: 16px;
+        padding: var(--c-space-10);
+        margin-bottom: var(--c-space-12);
+      }
+      .hero h1 {
+        font-size: 34px;
+        margin: 0 0 var(--c-space-5);
+        letter-spacing: -0.6px;
+      }
+      .ai-callout {
+        display: flex;
+        gap: var(--c-space-6);
+        align-items: flex-start;
+        margin-top: var(--c-space-8);
+        padding: var(--c-space-7);
+        border: 1px solid var(--primary-lower);
+        background: color-mix(in srgb, var(--primary-base) 6%, transparent);
+        border-radius: 12px;
+        font-size: 13px;
+        color: var(--text-medium);
+      }
+      .ai-callout a {
+        font-weight: 600;
+      }
+      .ai-badge {
+        flex: 0 0 auto;
+        background: var(--primary-base);
+        color: var(--text-static-white);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 4px 10px;
+        border-radius: 6px;
+      }
+      .hero p {
+        color: var(--text-medium);
+        max-width: 72ch;
+        margin: 0 0 var(--c-space-6);
+      }
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--c-space-4);
+      }
+      .flow {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: var(--c-space-4);
+        margin-top: var(--c-space-6);
+        font-size: 12px;
+      }
+      .flow .step {
+        padding: var(--c-space-3) var(--c-space-5);
+        border-radius: 8px;
+        border: 1px solid var(--outline-low);
+        background: var(--surface-low);
+        font-weight: 600;
+      }
+      .flow .arrow {
+        color: var(--text-low);
+      }
+
+      /* ---- Cards / grids ---- */
+      .grid {
+        display: grid;
+        gap: var(--c-space-6);
+      }
+      .swatch-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      }
+      .swatch {
+        border: 1px solid var(--outline-low);
+        border-radius: 12px;
+        overflow: hidden;
+        background: var(--surface-lowest);
+        cursor: pointer;
+        transition:
+          transform 0.08s ease,
+          box-shadow 0.08s ease;
+      }
+      .swatch:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgb(0 0 0 / 10%);
+      }
+      .swatch--common {
+        border-color: var(--primary-base);
+        box-shadow: 0 0 0 1px var(--primary-base);
+      }
+      .swatch .most-used {
+        background: var(--primary-base);
+        color: var(--text-static-white);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        padding: 3px 8px;
+        text-align: center;
+      }
+      .palette-note {
+        font-size: 11.5px;
+        font-weight: 600;
+        color: var(--warning-high);
+        background: var(--warning-lowest);
+        border: 1px solid var(--warning-lower);
+        padding: 1px 8px;
+        border-radius: 5px;
+      }
+      .swatch .chip {
+        height: 72px;
+        border-bottom: 1px solid var(--outline-lowest);
+      }
+      .swatch .meta {
+        padding: var(--c-space-5);
+      }
+      .swatch .tone {
+        font-weight: 700;
+        font-size: 12.5px;
+        text-transform: capitalize;
+      }
+      .swatch .var {
+        color: var(--text-low);
+        font-size: 11px;
+        margin-top: 2px;
+        word-break: break-all;
+      }
+      .swatch .val {
+        color: var(--text-low);
+        font-size: 10.5px;
+        margin-top: var(--c-space-3);
+      }
+      /* "Use for" purpose indicator on swatches */
+      .swatch .purpose {
+        margin-top: var(--c-space-4);
+        padding-top: var(--c-space-3);
+        border-top: 1px dashed var(--outline-low);
+        font-size: 11px;
+        line-height: 1.35;
+        color: var(--text-medium);
+        font-weight: 500;
+      }
+      /* "Use for" chip on typography rows */
+      .use-chip {
+        display: inline-block;
+        margin-top: var(--c-space-3);
+        padding: 2px 8px;
+        border-radius: 6px;
+        background: color-mix(in srgb, var(--primary-base) 10%, transparent);
+        color: var(--primary-high);
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1.4;
+      }
+      .recipes td span {
+        display: inline-block;
+        max-width: 320px;
+      }
+      .recipes code[data-copy] {
+        cursor: pointer;
+      }
+      .recipes tbody tr:hover {
+        background: color-mix(in srgb, var(--primary-base) 5%, transparent);
+      }
+      .recipes td.resolves {
+        color: var(--text-low);
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .recipes td.note {
+        color: var(--text-low);
+        font-size: 11.5px;
+        max-width: 220px;
+      }
+      .recipes td.note code {
+        font-size: 0.92em;
+      }
+
+      .palette-block {
+        margin-bottom: var(--c-space-9);
+      }
+      .palette-title {
+        display: flex;
+        align-items: baseline;
+        gap: var(--c-space-5);
+        margin-bottom: var(--c-space-5);
+      }
+      .palette-title h4 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .palette-title .usage {
+        color: var(--text-low);
+        font-size: 12.5px;
+      }
+
+      /* Card grid for guidance / components */
+      .card {
+        background: var(--surface-lowest);
+        border: 1px solid var(--outline-low);
+        border-radius: 12px;
+        padding: var(--c-space-8);
+      }
+      .cards-2 {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      }
+      .card h4 {
+        margin: 0 0 var(--c-space-4);
+        font-size: 15px;
+      }
+      .card p {
+        margin: 0 0 var(--c-space-5);
+        color: var(--text-medium);
+        font-size: 13px;
+      }
+
+      .demo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--c-space-6);
+        align-items: center;
+        padding: var(--c-space-8);
+        border: 1px dashed var(--outline-medium);
+        border-radius: 10px;
+        background: var(--surface-low);
+        margin-bottom: var(--c-space-5);
+      }
+      pre.code {
+        margin: 0;
+        background: var(--surface-contrast);
+        color: var(--text-contrast);
+        padding: var(--c-space-6);
+        border-radius: 10px;
+        overflow-x: auto;
+        font-size: 12px;
+        line-height: 1.6;
+      }
+      pre.code .tok-tag {
+        color: var(--accent-fuchsia-blue-low);
+      }
+      pre.code .tok-attr {
+        color: var(--accent-teal-base);
+      }
+      pre.code .tok-str {
+        color: var(--warning-low);
+      }
+      pre.code .tok-comment {
+        color: color-mix(in srgb, var(--text-contrast) 55%, transparent);
+        font-style: italic;
+      }
+
+      /* ---- Replicated app component styles (faithful to buttons.scss etc.) ---- */
+      .btn {
+        font-family: inherit;
+        font-size: var(--font-size-title-h9);
+        letter-spacing: 0.025em;
+        border-radius: 5px;
+        padding: 0.58rem 1rem;
+        border: 1px solid transparent;
+        cursor: pointer;
+        font-weight: 600;
+        line-height: 1.2;
+      }
+      .btn-primary {
+        background: var(--primary-base);
+        color: var(--text-static-white);
+        border-color: var(--primary-base);
+      }
+      .btn-primary:hover {
+        background: var(--primary-high);
+      }
+      .btn-success {
+        background: var(--success-base);
+        color: var(--text-static-white);
+        border-color: var(--success-base);
+      }
+      .btn-danger {
+        background: var(--error-base);
+        color: var(--text-static-white);
+        border-color: var(--error-base);
+      }
+      .btn-outline-secondary {
+        color: var(--text-medium);
+        background: var(--surface-lowest);
+        border-color: var(--outline-low);
+      }
+      .btn-outline-secondary:hover {
+        border-color: var(--outline-high);
+        background: var(--surface-medium);
+      }
+      .btn-outline-danger {
+        color: var(--error-base);
+        background: var(--surface-lowest);
+        border-color: var(--error-low);
+      }
+      .btn:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+      }
+      .btn-icon {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .form-label {
+        display: inline-block;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--text-low);
+        margin-bottom: var(--c-space-2);
+      }
+      .form-control {
+        width: 100%;
+        max-width: 320px;
+        padding: 0.5em;
+        border: 1px solid var(--outline-low);
+        border-radius: 4px;
+        background: var(--surface-lowest);
+        color: var(--text-high);
+        font-family: inherit;
+        font-size: 13px;
+      }
+      .form-control:focus {
+        outline: none;
+        border-color: var(--p-inputtext-focus-border-color, var(--primary-base));
+        box-shadow: var(
+          --p-inputtext-focus-box-shadow,
+          0 0 0 3px color-mix(in srgb, var(--primary-base) 18%, transparent)
+        );
+      }
+      .form-control.is-invalid {
+        border-color: var(--error-base);
+      }
+      .field-error {
+        color: var(--error-base);
+        font-size: 12px;
+        margin-top: var(--c-space-3);
+      }
+
+      /* Status tag / badge — mirrors status-tag.component */
+      .status-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--c-space-4);
+        height: 26px;
+        padding: 0 12px;
+        border-radius: 200px;
+        font-size: 12px;
+        font-weight: 600;
+        border: 1px solid transparent;
+      }
+      .status-tag .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: currentColor;
+      }
+      .status-tag.success {
+        background: var(--success-lowest);
+        color: var(--success-high);
+        border-color: var(--success-lower);
+      }
+      .status-tag.error {
+        background: var(--error-lowest);
+        color: var(--error-high);
+        border-color: var(--error-lower);
+      }
+      .status-tag.warning {
+        background: var(--warning-lowest);
+        color: var(--warning-highest);
+        border-color: var(--warning-lower);
+      }
+      .status-tag.info {
+        background: var(--primary-lowest);
+        color: var(--primary-higher);
+        border-color: var(--primary-lower);
+      }
+      .status-tag.draft {
+        background: var(--accent-fuchsia-blue-lowest);
+        color: var(--accent-fuchsia-blue-high);
+        border-color: var(--accent-fuchsia-blue-lower);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 3px 10px;
+        border-radius: 200px;
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--text-static-white);
+      }
+
+      /* Alerts */
+      .alert {
+        display: flex;
+        gap: var(--c-space-5);
+        padding: var(--c-space-6) var(--c-space-7);
+        border-radius: 10px;
+        border: 1px solid transparent;
+        font-size: 13px;
+        margin-bottom: var(--c-space-5);
+      }
+      .alert .ico {
+        font-weight: 700;
+      }
+      .alert.success {
+        background: var(--success-lowest);
+        color: var(--success-highest);
+        border-color: var(--success-lower);
+      }
+      .alert.error {
+        background: var(--error-lowest);
+        color: var(--error-highest);
+        border-color: var(--error-lower);
+      }
+      .alert.warning {
+        background: var(--warning-lowest);
+        color: var(--warning-highest);
+        border-color: var(--warning-lower);
+      }
+      .alert.info {
+        background: var(--primary-lowest);
+        color: var(--primary-higher);
+        border-color: var(--primary-lower);
+      }
+
+      /* App-like card sample */
+      .sample-card {
+        background: var(--surface-medium);
+        border: 1px solid var(--outline-low);
+        border-radius: 12px;
+        padding: var(--c-space-8);
+        max-width: 320px;
+      }
+      .sample-card .eyebrow {
+        color: var(--text-low);
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+      .sample-card h5 {
+        margin: var(--c-space-3) 0 var(--c-space-4);
+        font-size: 18px;
+      }
+
+      /* Typography table */
+      .type-row {
+        display: grid;
+        grid-template-columns: 220px 1fr;
+        gap: var(--c-space-7);
+        align-items: baseline;
+        padding: var(--c-space-6) 0;
+        border-bottom: 1px solid var(--outline-lowest);
+      }
+      .type-row .specs {
+        color: var(--text-low);
+        font-size: 12px;
+      }
+      .type-row .specs .cls {
+        color: var(--text-high);
+        font-weight: 700;
+        font-size: 13px;
+      }
+
+      /* Spacing scale */
+      .space-row {
+        display: grid;
+        grid-template-columns: 132px 48px minmax(220px, 360px) 1fr;
+        gap: var(--c-space-6);
+        align-items: center;
+        padding: var(--c-space-5) 0;
+        border-bottom: 1px solid var(--outline-lowest);
+      }
+      .space-head {
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--text-low);
+        font-weight: 700;
+        border-bottom: 1px solid var(--outline-low);
+        padding-bottom: var(--c-space-4);
+      }
+      .space-row .bar {
+        height: 16px;
+        background: var(--primary-low);
+        border-radius: 3px;
+      }
+      .space-row .name {
+        font-weight: 700;
+        font-size: 12.5px;
+      }
+      .space-row .px {
+        color: var(--text-low);
+        font-size: 12px;
+      }
+      /* 5 blocks separated by the actual gap value */
+      .space-row .blocks {
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+      }
+      .space-row .blocks span {
+        flex: 0 0 auto;
+        width: 18px;
+        height: 18px;
+        border-radius: 4px;
+        background: var(--primary-base);
+      }
+      .space-row .use {
+        font-size: 12px;
+        color: var(--text-low);
+        line-height: 1.4;
+      }
+      /* most-used steps — make them pop */
+      .space-row .use.common {
+        color: var(--text-high);
+        font-weight: 700;
+      }
+      .space-row .use.common::before {
+        content: '★ ';
+        color: var(--primary-base);
+      }
+
+      /* Do / Don't */
+      .dodont {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      }
+      .dd {
+        border-radius: 12px;
+        padding: var(--c-space-7);
+        border: 1px solid transparent;
+      }
+      .dd.do {
+        background: var(--success-lowest);
+        border-color: var(--success-lower);
+      }
+      .dd.dont {
+        background: var(--error-lowest);
+        border-color: var(--error-lower);
+      }
+      .dd h4 {
+        margin: 0 0 var(--c-space-5);
+        display: flex;
+        align-items: center;
+        gap: var(--c-space-4);
+      }
+      .dd .tag {
+        font-size: 11px;
+        font-weight: 700;
+        padding: 2px 8px;
+        border-radius: 5px;
+        color: var(--text-static-white);
+      }
+      .dd.do .tag {
+        background: var(--success-base);
+      }
+      .dd.dont .tag {
+        background: var(--error-base);
+      }
+      .dd ul {
+        margin: 0;
+        padding-left: var(--c-space-7);
+      }
+      .dd li {
+        margin-bottom: var(--c-space-4);
+        font-size: 13px;
+      }
+      .dd code {
+        background: color-mix(in srgb, var(--text-high) 8%, transparent);
+        padding: 1px 5px;
+        border-radius: 4px;
+      }
+
+      table.ref {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+      }
+      table.ref th,
+      table.ref td {
+        text-align: left;
+        padding: var(--c-space-5) var(--c-space-6);
+        border-bottom: 1px solid var(--outline-lowest);
+        vertical-align: top;
+      }
+      table.ref th {
+        color: var(--text-low);
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+      table.ref td code {
+        background: color-mix(in srgb, var(--text-high) 7%, transparent);
+        padding: 1px 6px;
+        border-radius: 4px;
+      }
+
+      .hint {
+        font-size: 12px;
+        color: var(--text-low);
+        margin-top: var(--c-space-4);
+      }
+      .empty {
+        color: var(--text-low);
+        font-style: italic;
+        padding: var(--c-space-8);
+      }
+
+      /* copy toast */
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        left: 50%;
+        transform: translateX(-50%) translateY(20px);
+        background: var(--surface-contrast);
+        color: var(--text-contrast);
+        padding: var(--c-space-5) var(--c-space-8);
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          opacity 0.18s ease,
+          transform 0.18s ease;
+        z-index: 100;
+      }
+      .toast.show {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+
+      @media (max-width: 880px) {
+        .layout {
+          grid-template-columns: 1fr;
+        }
+        .sidebar {
+          display: none;
+        }
+        .content {
+          padding: var(--c-space-7);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="layout">
+      <!-- ============ SIDEBAR ============ -->
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark"></div>
+          <div>
+            <div class="brand-name">Corridor</div>
+            <div class="brand-sub">Design Tokens</div>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="#intro">Overview</a>
+          <div class="nav-group-label">Foundations</div>
+          <a href="#brand">Brand colors</a>
+          <a href="#state">State colors</a>
+          <a href="#neutral">Surface · Text · Icon · Outline</a>
+          <a href="#accent">Accent colors</a>
+          <a href="#typography">Typography</a>
+          <a href="#spacing">Spacing</a>
+          <div class="nav-group-label">Components</div>
+          <a href="#buttons">Buttons</a>
+          <a href="#tags">Badges &amp; status tags</a>
+          <a href="#forms">Labels &amp; forms</a>
+          <a href="#alerts">Alerts</a>
+          <a href="#icons">Icons</a>
+          <div class="nav-group-label">Reference</div>
+          <a href="#patterns">Common patterns ★</a>
+          <a href="#cheatsheet">Utility class cheat-sheet</a>
+          <a href="#rules">Do &amp; Don't</a>
+          <a
+            href="../../sass/corridor/DESIGN_TOKENS.md"
+            target="_blank"
+            rel="noopener">
+            Token reference (.md) ↗
+          </a>
+        </nav>
+      </aside>
+
+      <!-- ============ MAIN ============ -->
+      <div class="main">
+        <div class="topbar">
+          <div class="search">
+            <input
+              id="search"
+              type="search"
+              placeholder="Search tokens, classes, e.g. primary-base, surface, error…" />
+          </div>
+          <div class="topbar-spacer"></div>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button">
+            <span id="themeIcon">🌙</span>
+            <span id="themeLabel">Dark</span>
+          </button>
+        </div>
+
+        <div class="content">
+          <!-- ===== INTRO ===== -->
+          <section id="intro">
+            <div class="hero">
+              <h1>Corridor Design Tokens</h1>
+              <p>
+                The main semantic tokens, typography scale, spacing steps and common UI recipes in
+                one place. Click any swatch, token or class to copy.
+              </p>
+              <div class="flow">
+                <span class="step">
+                  Primitives
+                  <span style="color: var(--text-low)">($dodger-blue-500)</span>
+                </span>
+                <span class="arrow">→</span>
+                <span class="step">
+                  Derivatives
+                  <span style="color: var(--text-low)">($primary-base)</span>
+                </span>
+                <span class="arrow">→</span>
+                <span class="step">
+                  CSS var
+                  <span style="color: var(--text-low)">(--primary-base)</span>
+                </span>
+                <span class="arrow">→</span>
+                <span class="step">
+                  Utility
+                  <span style="color: var(--text-low)">(.bg-primary-base)</span>
+                </span>
+              </div>
+              <p
+                class="hint"
+                style="margin-top: var(--c-space-7)">
+                <strong>Never hardcode hex.</strong>
+                Use a token or utility class. Primitives build tokens — don't use them in app code.
+              </p>
+            </div>
+
+            <div class="ai-callout">
+              <div class="ai-badge">AI / MCP</div>
+              <div>
+                <strong>Generating UI with an agent?</strong>
+                Feed it the token reference
+                <a href="../../sass/corridor/DESIGN_TOKENS.md"><code>DESIGN_TOKENS.md</code></a>
+                (in
+                <code class="mono">src/assets/sass/corridor/</code>
+                ), and instruct it to use only these tokens and classes. Verify shared-component
+                markup against the real Angular component before reusing it.
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== BRAND ===== -->
+          <section id="brand">
+            <div class="section-head">
+              <h2>Brand colors</h2>
+              <p>
+                <strong>Primary</strong>
+                = actions, links, focus.
+                <strong>Secondary</strong>
+                = neutral gray ramp. Tones: lowest → lower → low → base → high → higher.
+              </p>
+            </div>
+            <div id="brand-mount"></div>
+          </section>
+
+          <!-- ===== STATE ===== -->
+          <section id="state">
+            <div class="section-head">
+              <h2>State colors</h2>
+              <p>
+                <code class="mono">-base</code>
+                = the signal (icon, dot, solid button) ·
+                <code class="mono">-lowest/-lower</code>
+                = tint &amp; border ·
+                <code class="mono">-high/-highest</code>
+                = text on tint.
+              </p>
+            </div>
+            <div
+              class="grid cards-2"
+              style="margin-bottom: var(--c-space-9)">
+              <div class="card">
+                <h4 style="color: var(--success-base)">✓ Success</h4>
+                <p>Completed, approved, healthy.</p>
+                <span class="status-tag success">
+                  <span class="dot"></span>
+                  Approved
+                </span>
+              </div>
+              <div class="card">
+                <h4 style="color: var(--error-base)">✕ Error</h4>
+                <p>Failed, invalid, destructive, rejected.</p>
+                <span class="status-tag error">
+                  <span class="dot"></span>
+                  Failed
+                </span>
+              </div>
+              <div class="card">
+                <h4 style="color: var(--warning-base)">⚠ Warning</h4>
+                <p>Pending, expiring, caution.</p>
+                <span class="status-tag warning">
+                  <span class="dot"></span>
+                  Pending
+                </span>
+              </div>
+            </div>
+            <div id="state-mount"></div>
+          </section>
+
+          <!-- ===== NEUTRAL ===== -->
+          <section id="neutral">
+            <div class="section-head">
+              <h2>Surface · Text · Icon · Outline</h2>
+              <p>
+                The neutral system behind ~90% of UI — and what matters most for dark mode. Each
+                emits a plain utility class (no
+                <code class="mono">bg-</code>
+                /
+                <code class="mono">text-</code>
+                prefix).
+              </p>
+            </div>
+            <div id="neutral-mount"></div>
+          </section>
+
+          <!-- ===== ACCENT ===== -->
+          <section id="accent">
+            <div class="section-head">
+              <h2>Accent colors</h2>
+              <p>
+                Categorical hues for charts, tags and lineage. Use for identity, not status. Most
+                accent palettes swap in dark mode;
+                <code class="mono">accent-orange</code>
+                currently stays fixed.
+              </p>
+            </div>
+            <div id="accent-mount"></div>
+          </section>
+
+          <!-- ===== TYPOGRAPHY ===== -->
+          <section id="typography">
+            <div class="section-head">
+              <h2>Typography</h2>
+              <p>
+                All tokenized type utilities use
+                <strong>DM Sans</strong>
+                .
+                <strong>Display</strong>
+                = hero ·
+                <strong>Title</strong>
+                = headings/labels ·
+                <strong>Body</strong>
+                = content. One class each, e.g.
+                <code class="mono">text-title-h7</code>
+                .
+              </p>
+            </div>
+            <div class="subhead">
+              Display —
+              <span style="text-transform: none; font-weight: 500">large hero text</span>
+            </div>
+            <div id="type-display"></div>
+            <div class="subhead">
+              Title —
+              <span style="text-transform: none; font-weight: 500">headings &amp; labels</span>
+            </div>
+            <div id="type-title"></div>
+            <div class="subhead">
+              Body —
+              <span style="text-transform: none; font-weight: 500">paragraph &amp; UI text</span>
+            </div>
+            <div id="type-body"></div>
+            <p class="hint">
+              Weights: 400 (body), 600 (display/title). Prefer Corridor token classes like
+              <code class="mono">.text-low</code>
+              ,
+              <code class="mono">.text-medium</code>
+              ,
+              <code class="mono">.text-high</code>
+              , and the typed utilities above.
+            </p>
+          </section>
+
+          <!-- ===== SPACING ===== -->
+          <section id="spacing">
+            <div class="section-head">
+              <h2>Spacing</h2>
+              <p>
+                Use the
+                <code class="mono">--c-space-*</code>
+                scale for padding, margin and gap so rhythm stays consistent. e.g.
+                <code class="mono">padding: var(--c-space-6) var(--c-space-8);</code>
+              </p>
+            </div>
+            <div id="spacing-mount"></div>
+          </section>
+
+          <!-- ===== BUTTONS ===== -->
+          <section id="buttons">
+            <div class="section-head">
+              <h2>Buttons</h2>
+              <p>
+                Built on Bootstrap's
+                <code class="mono">.btn</code>
+                with token-driven colors.
+              </p>
+            </div>
+            <div class="demo">
+              <button class="btn btn-primary">Primary action</button>
+              <button class="btn btn-outline-secondary">Cancel</button>
+              <button class="btn btn-success">Approve</button>
+              <button class="btn btn-danger">Delete</button>
+              <button class="btn btn-outline-danger">Reject</button>
+              <button class="btn btn-primary btn-icon">＋ New job</button>
+              <button
+                class="btn btn-primary"
+                disabled>
+                Disabled
+              </button>
+            </div>
+            <pre class="code">
+<span class="tok-tag">&lt;button</span> <span class="tok-attr">class</span>=<span class="tok-str">"btn btn-primary"</span><span class="tok-tag">&gt;</span>Primary action<span class="tok-tag">&lt;/button&gt;</span>
+<span class="tok-tag">&lt;button</span> <span class="tok-attr">class</span>=<span class="tok-str">"btn btn-outline-secondary"</span><span class="tok-tag">&gt;</span>Cancel<span class="tok-tag">&lt;/button&gt;</span>
+<span class="tok-tag">&lt;button</span> <span class="tok-attr">class</span>=<span class="tok-str">"btn btn-danger"</span><span class="tok-tag">&gt;</span>Delete<span class="tok-tag">&lt;/button&gt;</span></pre>
+            <p class="hint">
+              <strong>primary</strong>
+              = main action ·
+              <strong>outline-secondary</strong>
+              = cancel ·
+              <strong>success</strong>
+              = approve ·
+              <strong>danger</strong>
+              = destructive. Solid buttons use
+              <code class="mono">--text-static-white</code>
+              (stays white in both themes).
+            </p>
+          </section>
+
+          <!-- ===== TAGS ===== -->
+          <section id="tags">
+            <div class="section-head">
+              <h2>Badges &amp; status tags</h2>
+              <p>
+                Pill-shaped indicators. Badges below are safe token recipes. The status row is a
+                documentation demo using the same semantic colors; the canonical app primitive is
+                <code class="mono">&lt;cor-status-tag&gt;</code>
+                .
+              </p>
+            </div>
+            <div class="subhead">Status color recipe (documentation demo)</div>
+            <div class="demo">
+              <span class="status-tag success">
+                <span class="dot"></span>
+                Active
+              </span>
+              <span class="status-tag error">
+                <span class="dot"></span>
+                Failed
+              </span>
+              <span class="status-tag warning">
+                <span class="dot"></span>
+                Pending
+              </span>
+              <span class="status-tag info">
+                <span class="dot"></span>
+                Running
+              </span>
+              <span class="status-tag draft">
+                <span class="dot"></span>
+                Draft
+              </span>
+            </div>
+            <div class="subhead">Solid badges (categorical / accent)</div>
+            <div class="demo">
+              <span
+                class="badge"
+                style="background: var(--accent-purple-base)">
+                New
+              </span>
+              <span
+                class="badge"
+                style="background: var(--accent-teal-base)">
+                Beta
+              </span>
+              <span
+                class="badge"
+                style="background: var(--accent-indigo-base)">
+                v2.1
+              </span>
+              <span
+                class="badge"
+                style="background: var(--primary-base)">
+                Model
+              </span>
+              <span
+                class="badge"
+                style="background: var(--accent-fuchsia-blue-base)">
+                Dataset
+              </span>
+            </div>
+            <pre class="code">
+<span class="tok-comment">&lt;!-- canonical shared primitive --&gt;</span>
+<span class="tok-tag">&lt;cor-status-tag</span> <span class="tok-attr">status</span>=<span class="tok-str">"Approved"</span> <span class="tok-attr">mode</span>=<span class="tok-str">"outline"</span><span class="tok-tag">&gt;&lt;/cor-status-tag&gt;</span>
+
+<span class="tok-comment">&lt;!-- categorical badge: solid accent + static-white text --&gt;</span>
+<span class="tok-tag">&lt;span</span> <span class="tok-attr">class</span>=<span class="tok-str">"badge bg-accent-purple-base text-static-white"</span><span class="tok-tag">&gt;</span>New<span class="tok-tag">&lt;/span&gt;</span></pre>
+          </section>
+
+          <!-- ===== FORMS ===== -->
+          <section id="forms">
+            <div class="section-head">
+              <h2>Labels &amp; forms</h2>
+              <p>
+                Labels inherit the base label styling from
+                <code class="mono">_form.scss</code>
+                (14px · 600 ·
+                <code class="mono">--text-low</code>
+                ). Inputs use surface + outline; border turns
+                <code class="mono">--error-base</code>
+                when invalid.
+              </p>
+            </div>
+            <div
+              class="demo"
+              style="gap: var(--c-space-9)">
+              <div>
+                <label
+                  class="form-label"
+                  for="d1">
+                  First name
+                </label>
+                <input
+                  class="form-control"
+                  id="d1"
+                  value="Ada" />
+              </div>
+              <div>
+                <label
+                  class="form-label"
+                  for="d2">
+                  Email
+                </label>
+                <input
+                  class="form-control is-invalid"
+                  id="d2"
+                  value="not-an-email" />
+                <div class="field-error">Enter a valid email address.</div>
+              </div>
+            </div>
+            <pre class="code">
+<span class="tok-tag">&lt;label</span> <span class="tok-attr">class</span>=<span class="tok-str">"form-label"</span><span class="tok-tag">&gt;</span>First name<span class="tok-tag">&lt;/label&gt;</span>
+<span class="tok-tag">&lt;input</span> <span class="tok-attr">class</span>=<span class="tok-str">"form-control"</span> <span class="tok-tag">/&gt;</span>
+<span class="tok-tag">&lt;div</span> <span class="tok-attr">class</span>=<span class="tok-str">"field-error"</span><span class="tok-tag">&gt;</span>Enter a valid email.<span class="tok-tag">&lt;/div&gt;</span></pre>
+          </section>
+
+          <!-- ===== ALERTS ===== -->
+          <section id="alerts">
+            <div class="section-head">
+              <h2>Alerts &amp; toasts</h2>
+              <p>Inline messages and notifications. Same semantic mapping as status tags.</p>
+            </div>
+            <div class="alert success">
+              <span class="ico">✓</span>
+              <div>
+                <strong>Saved.</strong>
+                Your changes were applied successfully.
+              </div>
+            </div>
+            <div class="alert error">
+              <span class="ico">✕</span>
+              <div>
+                <strong>Job failed.</strong>
+                The pipeline stopped at step 3.
+              </div>
+            </div>
+            <div class="alert warning">
+              <span class="ico">⚠</span>
+              <div>
+                <strong>Heads up.</strong>
+                This dataset expires in 2 days.
+              </div>
+            </div>
+            <div class="alert info">
+              <span class="ico">ℹ</span>
+              <div>
+                <strong>Note.</strong>
+                3 records were skipped during import.
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== ICONS ===== -->
+          <section id="icons">
+            <div class="section-head">
+              <h2>Icons</h2>
+              <p>
+                <strong>ng-icon</strong>
+                (feather). Color with a token —
+                <code class="mono">--icon-*</code>
+                for neutral,
+                <code class="mono">--success/-warning/-error-base</code>
+                for status. Never a named color.
+              </p>
+            </div>
+            <div
+              class="demo"
+              style="font-size: 22px">
+              <span style="color: var(--icon-high)">◆</span>
+              <span style="color: var(--icon-medium)">◆</span>
+              <span style="color: var(--icon-low)">◆</span>
+              <span style="color: var(--icon-disabled)">◆</span>
+              <span style="color: var(--success-base)">✓</span>
+              <span style="color: var(--warning-base)">⚠</span>
+              <span style="color: var(--error-base)">✕</span>
+            </div>
+            <pre class="code">
+<span class="tok-tag">&lt;ng-icon</span> <span class="tok-attr">name</span>=<span class="tok-str">"featherCheck"</span> <span class="tok-attr">color</span>=<span class="tok-str">"var(--success-base)"</span> <span class="tok-tag">/&gt;</span>
+<span class="tok-tag">&lt;ng-icon</span> <span class="tok-attr">name</span>=<span class="tok-str">"featherX"</span> <span class="tok-attr">color</span>=<span class="tok-str">"var(--error-base)"</span> <span class="tok-tag">/&gt;</span>
+<span class="tok-tag">&lt;ng-icon</span> <span class="tok-attr">name</span>=<span class="tok-str">"featherChevronLeft"</span> <span class="tok-attr">color</span>=<span class="tok-str">"var(--icon-low)"</span> <span class="tok-attr">size</span>=<span class="tok-str">"16"</span> <span class="tok-tag">/&gt;</span>
+<span class="tok-comment">&lt;!-- white icon on a colored button --&gt;</span>
+<span class="tok-tag">&lt;ng-icon</span> <span class="tok-attr">name</span>=<span class="tok-str">"featherEdit3"</span> <span class="tok-attr">color</span>=<span class="tok-str">"var(--icon-static-white)"</span> <span class="tok-tag">/&gt;</span></pre>
+          </section>
+
+          <!-- ===== COMMON PATTERNS ===== -->
+          <section id="patterns">
+            <div class="section-head">
+              <h2>Common patterns — what to use for what ★</h2>
+              <p>
+                Common UI element → recommended class &amp; token recipe from the current codebase.
+                Click any cell to copy.
+              </p>
+            </div>
+            <div id="patterns-mount"></div>
+            <p class="hint">
+              Labels aren't fully standardized — a few screens use
+              <code class="mono">text-body-b5 text-medium</code>
+              inline instead of
+              <code class="mono">.form-label</code>
+              .
+            </p>
+          </section>
+
+          <!-- ===== CHEATSHEET ===== -->
+          <section id="cheatsheet">
+            <div class="section-head">
+              <h2>Utility class cheat-sheet</h2>
+              <p>
+                How the generator turns each palette into classes. All utilities use
+                <code class="mono">!important</code>
+                and resolve to the matching CSS variable.
+              </p>
+            </div>
+            <table class="ref">
+              <thead>
+                <tr>
+                  <th>Palette</th>
+                  <th>Generated classes</th>
+                  <th>Sets</th>
+                  <th>Example</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>primary, secondary, accent-*, error, success, warning</td>
+                  <td>
+                    <code>.bg-&lt;palette&gt;-&lt;tone&gt;</code>
+                    <br />
+                    <code>.text-&lt;palette&gt;-&lt;tone&gt;</code>
+                  </td>
+                  <td>
+                    background-color
+                    <br />
+                    color
+                  </td>
+                  <td>
+                    <code>.bg-primary-base</code>
+                    <br />
+                    <code>.text-error-base</code>
+                  </td>
+                </tr>
+                <tr>
+                  <td>surface</td>
+                  <td><code>.surface-&lt;tone&gt;</code></td>
+                  <td>background-color</td>
+                  <td><code>.surface-medium</code></td>
+                </tr>
+                <tr>
+                  <td>text</td>
+                  <td><code>.text-&lt;tone&gt;</code></td>
+                  <td>color</td>
+                  <td><code>.text-high</code></td>
+                </tr>
+                <tr>
+                  <td>icon</td>
+                  <td><code>.icon-&lt;tone&gt;</code></td>
+                  <td>color</td>
+                  <td><code>.icon-low</code></td>
+                </tr>
+                <tr>
+                  <td>outline</td>
+                  <td><code>.outline-&lt;tone&gt;</code></td>
+                  <td>border-color + 1px solid</td>
+                  <td><code>.outline-low</code></td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="hint">
+              Full generated list lives in
+              <code class="mono">src/assets/sass/corridor/DESIGN_TOKENS.md</code>
+              .
+            </p>
+          </section>
+
+          <!-- ===== RULES ===== -->
+          <section id="rules">
+            <div class="section-head">
+              <h2>Do &amp; Don't (dark-mode safety)</h2>
+              <p>
+                Adaptive semantic tokens swap via
+                <code class="mono">[data-theme='dark']</code>
+                . Hardcoded colors bypass that and break dark mode. A few non-semantic values stay
+                fixed by design.
+              </p>
+            </div>
+            <div class="grid dodont">
+              <div class="dd do">
+                <h4>
+                  <span class="tag">DO</span>
+                  Use tokens for every UI color
+                </h4>
+                <ul>
+                  <li>
+                    <code>background: var(--surface-lowest)</code>
+                    for page/card backgrounds
+                  </li>
+                  <li>
+                    <code>color: var(--text-high)</code>
+                    /
+                    <code>--text-medium</code>
+                    /
+                    <code>--text-low</code>
+                    for text hierarchy
+                  </li>
+                  <li>
+                    <code>border: 1px solid var(--outline-low)</code>
+                    for dividers
+                  </li>
+                  <li>
+                    <code>color-mix(in srgb, var(--primary-base) 12%, transparent)</code>
+                    for alpha tints
+                  </li>
+                  <li>
+                    <code>var(--text-static-white)</code>
+                    only on permanently-colored backgrounds
+                  </li>
+                </ul>
+              </div>
+              <div class="dd dont">
+                <h4>
+                  <span class="tag">DON'T</span>
+                  Hardcode or misuse tokens
+                </h4>
+                <ul>
+                  <li>
+                    <code>background: #fff</code>
+                    /
+                    <code>white</code>
+                    → use
+                    <code>--surface-lowest</code>
+                  </li>
+                  <li>
+                    <code>color: #212529</code>
+                    /
+                    <code>black</code>
+                    → use
+                    <code>--text-high</code>
+                  </li>
+                  <li>
+                    <code>rgba(12,140,233,.1)</code>
+                    → use
+                    <code>color-mix()</code>
+                    with the token
+                  </li>
+                  <li>
+                    <code>--surface-static-white</code>
+                    on a card/panel → invisible in light mode
+                  </li>
+                  <li>
+                    Primitives like
+                    <code>$dodger-blue-500</code>
+                    in app code → use the semantic token
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <p class="hint">
+              Exception: black drop-shadows like
+              <code class="mono">box-shadow: 0 2px 8px rgb(0 0 0 / 10%)</code>
+              are fine in both themes.
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="toast"
+      id="toast">
+      Copied!
+    </div>
+
+    <script>
+      /* ============================================================
+         Token data — drives the generated catalogue sections
+         ============================================================ */
+      const BRAND_TONES = ['lowest', 'lower', 'low', 'base', 'high', 'higher'];
+      const STATE_TONES = ['lowest', 'lower', 'low', 'base', 'high', 'highest'];
+
+      // ★ = most-used tone in this codebase (verified by grep counts).
+      const BRAND = [
+        {
+          name: 'primary',
+          label: 'Primary',
+          tones: BRAND_TONES,
+          prefixed: true,
+          usage:
+            'Primary actions, links, active states. (most-used brand palette — primary-base ≈ 200 uses)',
+          common: ['base'],
+          purposes: {
+            lowest: 'Info-alert background, selected-row tint (blue-50)',
+            lower: 'Hover tint / info badge border',
+            low: 'Light primary tints',
+            base: 'Primary buttons, links, active nav, selected workflow nodes, info toasts',
+            high: 'Primary hover / pressed, link hover',
+            higher: 'Primary text sitting on a light tint',
+          },
+        },
+        {
+          name: 'secondary',
+          label: 'Secondary',
+          tones: BRAND_TONES,
+          prefixed: true,
+          usage: 'Low-emphasis neutral. Rarely used today — prefer text/surface/outline tokens.',
+          note: 'Rarely referenced in the app (≈2 uses).',
+          purposes: {
+            lowest: 'Subtle neutral fill',
+            lower: 'Neutral chip / hover bg',
+            low: 'Muted borders on neutral controls',
+            base: 'Secondary / neutral text',
+            high: 'Stronger neutral text',
+            higher: 'High-emphasis neutral text',
+          },
+        },
+      ];
+
+      const STATE = [
+        {
+          name: 'error',
+          label: 'Error',
+          tones: STATE_TONES,
+          prefixed: true,
+          usage: 'Failures, validation, destructive, rejected. (error-base ≈ 51 uses)',
+          common: ['base'],
+          purposes: {
+            lowest: 'Rejected/error tag tinted bg (outline variant)',
+            lower: 'Error tag / alert border',
+            low: 'Subtle error accents',
+            base: 'Invalid inputs, validation messages, delete/reject, error toasts, rejected tag',
+            high: 'Error text on a tinted background',
+            highest: 'Strongest error emphasis',
+          },
+        },
+        {
+          name: 'success',
+          label: 'Success',
+          tones: STATE_TONES,
+          prefixed: true,
+          usage: 'Completed, approved, healthy, positive. (success-base ≈ 26 uses)',
+          common: ['base'],
+          purposes: {
+            lowest: 'Approved/active tag tinted bg (outline variant)',
+            lower: 'Success tag border',
+            low: 'Subtle success accents',
+            base: 'Approved & active status tags, success toasts, check icons',
+            high: 'Success text on a tinted background',
+            highest: 'Strongest success emphasis',
+          },
+        },
+        {
+          name: 'warning',
+          label: 'Warning',
+          tones: STATE_TONES,
+          prefixed: true,
+          usage: 'Pending, expiring, non-blocking caution. (warning-base ≈ 26 uses)',
+          common: ['base'],
+          purposes: {
+            lowest: 'Pending tag tinted bg (outline variant)',
+            lower: 'Warning tag border',
+            low: 'Subtle warning accents',
+            base: 'Pending status tags, caution badges, warning toasts, .warning text',
+            high: 'Warning text on a tinted background',
+            highest: 'Strongest warning emphasis',
+          },
+        },
+      ];
+
+      const ACCENT = [
+        'orange',
+        'purple',
+        'pink',
+        'teal',
+        'indigo',
+        'lime',
+        'fuchsia',
+        'cyan',
+        'prelude',
+        'fuchsia-blue',
+      ].map(c => ({
+        name: 'accent-' + c,
+        label: 'Accent ' + c.replace('-', ' '),
+        tones: BRAND_TONES,
+        prefixed: true,
+        usage: 'Categorical / decorative.',
+      }));
+
+      const NEUTRAL = [
+        {
+          name: 'surface',
+          label: 'Surface',
+          tones: [
+            'lowest',
+            'low',
+            'medium',
+            'high',
+            'highest',
+            'disabled',
+            'contrast',
+            'static-white',
+          ],
+          kind: 'surface',
+          usage: 'Backgrounds & elevation. .surface-<tone> sets background-color.',
+          common: ['lowest', 'medium'],
+          purposes: {
+            lowest: 'Page background, form inputs, card interiors (white) — ≈138 uses',
+            low: 'Subtle hover backgrounds (gray-50)',
+            medium: 'Card & tab backgrounds, button hover, status-tag bg — ≈138 uses',
+            high: 'Darker subtle backgrounds (gray-200)',
+            highest: 'Top-most interactive surface',
+            disabled: 'Disabled control background',
+            contrast: 'Inverted surface — tooltips, scrim, dark popover',
+            'static-white': 'White-on-colored only — never a page/card bg',
+          },
+        },
+        {
+          name: 'text',
+          label: 'Text',
+          tones: ['low', 'medium', 'high', 'disabled', 'contrast', 'static-white'],
+          kind: 'text',
+          usage: 'Text hierarchy. .text-<tone> sets color.',
+          common: ['high', 'low'],
+          purposes: {
+            high: 'Headings, key values, button labels, primary text — ≈154 uses',
+            medium: 'Default body / paragraph text (gray-800) — ≈112 uses',
+            low: 'Form labels, secondary & muted text, descriptions, placeholders — ≈123 uses',
+            disabled: 'Disabled / inactive text',
+            contrast: 'Text on an inverted (contrast) surface',
+            'static-white': 'Text on colored buttons, badges, toasts',
+          },
+        },
+        {
+          name: 'icon',
+          label: 'Icon',
+          tones: ['low', 'medium', 'high', 'disabled', 'contrast', 'static-white'],
+          kind: 'text',
+          usage: 'Icon color. .icon-<tone> sets color. (mirrors text tones)',
+          common: ['medium'],
+          purposes: {
+            high: 'Active / emphasized icons',
+            medium: 'Default icons — menus, controls',
+            low: 'Inactive / secondary icons, sidebar inactive, chevrons',
+            disabled: 'Disabled icons',
+            contrast: 'Icons on an inverted surface',
+            'static-white': 'Icons on a colored button / chip',
+          },
+        },
+        {
+          name: 'outline',
+          label: 'Outline',
+          tones: ['lowest', 'low', 'medium', 'high', 'highest'],
+          kind: 'outline',
+          usage:
+            'Borders & dividers. .outline-<tone> sets border-color + 1px solid. (outline-low is the single most-used token — ≈211 uses)',
+          common: ['low'],
+          purposes: {
+            lowest: 'Faint dividers (gray-100)',
+            low: 'Default borders — cards, inputs, buttons, workflow nodes, dividers',
+            medium: 'Hover borders, secondary dividers',
+            high: 'Emphasis / focus border',
+            highest: 'Max-contrast border',
+          },
+        },
+      ];
+
+      const STATIC_TONES = new Set(['static-white']);
+
+      function classesFor(p, tone) {
+        if (p.kind === 'surface') return ['.surface-' + tone];
+        if (p.kind === 'text') return ['.' + p.name + '-' + tone];
+        if (p.kind === 'outline') return ['.outline-' + tone];
+        return ['.bg-' + p.name + '-' + tone, '.text-' + p.name + '-' + tone];
+      }
+
+      function resolved(varName) {
+        return getComputedStyle(document.documentElement).getPropertyValue(varName).trim();
+      }
+
+      function swatchHTML(p, tone) {
+        const v = '--' + p.name + '-' + tone;
+        const isStatic = STATIC_TONES.has(tone);
+        const isCommon = p.common && p.common.includes(tone);
+        const classes = classesFor(p, tone);
+        const purpose = p.purposes && p.purposes[tone] ? p.purposes[tone] : '';
+        const search = (
+          v +
+          ' ' +
+          classes.join(' ') +
+          ' ' +
+          p.name +
+          ' ' +
+          tone +
+          ' ' +
+          purpose +
+          (isCommon ? ' most used common' : '')
+        ).toLowerCase();
+        const tip = purpose
+          ? `Use for: ${purpose}\n\nClick to copy var(${v})`
+          : `Click to copy var(${v})`;
+        return `
+          <div class="swatch${isCommon ? ' swatch--common' : ''}" data-copy="${v}" data-search="${search}" title="${tip}">
+            ${isCommon ? '<div class="most-used">★ Most used</div>' : ''}
+            <div class="chip" style="background:${p.kind === 'outline' || p.kind === 'text' ? 'var(--surface-low)' : 'var(' + v + ')'};${
+              p.kind === 'outline' ? 'box-shadow:inset 0 0 0 4px var(' + v + ')' : ''
+            }${p.kind === 'text' ? `display:flex;align-items:center;justify-content:center;color:var(${v});font-weight:700;font-size:20px` : ''}">${
+              p.kind === 'text' ? 'Aa' : ''
+            }</div>
+            <div class="meta">
+              <div class="tone">${tone}${isStatic ? ' <span style="color:var(--warning-high)" title="Does not change in dark mode">★</span>' : ''}</div>
+              <div class="var mono">${v}</div>
+              <div class="val mono" data-val="${v}"></div>
+              <div class="val mono" style="color:var(--text-medium)">${classes.join('  ')}</div>
+              ${purpose ? `<div class="purpose" title="Use for: ${purpose}">▸ ${purpose}</div>` : ''}
+            </div>
+          </div>`;
+      }
+
+      function paletteBlock(p) {
+        const swatches = p.tones.map(t => swatchHTML(p, t)).join('');
+        return `
+          <div class="palette-block" data-palette="${p.name}">
+            <div class="palette-title">
+              <h4>${p.label}</h4>
+              <span class="usage">${p.usage}</span>
+              ${p.note ? `<span class="palette-note">${p.note}</span>` : ''}
+            </div>
+            <div class="grid swatch-grid">${swatches}</div>
+          </div>`;
+      }
+
+      function mount(id, palettes) {
+        document.getElementById(id).innerHTML = palettes.map(paletteBlock).join('');
+      }
+
+      mount('brand-mount', BRAND);
+      mount('state-mount', STATE);
+      mount('neutral-mount', NEUTRAL);
+      mount('accent-mount', ACCENT);
+
+      /* ---- Fill in resolved rgb values ---- */
+      function refreshValues() {
+        document.querySelectorAll('[data-val]').forEach(el => {
+          el.textContent = resolved(el.getAttribute('data-val'));
+        });
+      }
+      refreshValues();
+
+      /* ============================================================
+         Typography
+         ============================================================ */
+      // [class, size, line-height, weight, purpose (what to use it for)]
+      const DISPLAY = [
+        ['text-display-h1', 64, 84, 600, 'Hero numbers / big stat values on dashboards'],
+        ['text-display-h2', 48, 64, 600, 'Empty-state & marketing hero headlines'],
+        ['text-display-h3', 40, 56, 600, 'Large feature headlines, onboarding'],
+        ['text-display-h4', 32, 44, 600, 'Section hero, big KPI tiles'],
+        ['text-display-h5', 24, 32, 600, 'Small hero / prominent stat label'],
+      ];
+      const TITLE = [
+        ['text-title-h6', 20, 28, 600, 'Page title (top of a view) / modal title'],
+        ['text-title-h7', 16, 24, 600, 'Section heading / card title'],
+        ['text-title-h8', 14, 20, 600, 'Form labels, sub-section headings, table column headers'],
+        [
+          'text-title-h9',
+          12,
+          16,
+          600,
+          'Overline, chip/tag text, status-tag text, small captions-bold',
+        ],
+      ];
+      const BODY = [
+        ['text-body-b1', 24, 32, 400, 'Lead paragraph / intro copy'],
+        ['text-body-b2', 20, 28, 400, 'Large body text, prominent descriptions'],
+        ['text-body-b3', 16, 24, 400, 'Comfortable reading body (docs, long text)'],
+        [
+          'text-body-b4',
+          14,
+          20,
+          400,
+          'Default UI body text — descriptions, table cells, menu items',
+        ],
+        ['text-body-b5', 12, 16, 400, 'Helper text, captions, metadata, timestamps'],
+        ['text-body-b6', 10, 12, 400, 'Fine print, dense labels, tiny annotations'],
+      ];
+      function typeRows(rows) {
+        return rows
+          .map(
+            ([cls, size, lh, weight, purpose]) => `
+          <div class="type-row" data-search="${cls} ${purpose.toLowerCase()}" data-copy=".${cls}" title="Use .${cls} for: ${purpose}">
+            <div class="specs">
+              <div class="cls mono">.${cls}</div>
+              <div>${size}px · line ${lh} · ${weight}</div>
+              <div class="use-chip" title="Use for: ${purpose}">▸ ${purpose}</div>
+            </div>
+            <div style="font-family:var(--font-family-primary);font-size:${size}px;line-height:${lh}px;font-weight:${weight};letter-spacing:${
+              size >= 48 ? '-0.5px' : '0'
+            }">The quick brown fox</div>
+          </div>`,
+          )
+          .join('');
+      }
+      document.getElementById('type-display').innerHTML = typeRows(DISPLAY);
+      document.getElementById('type-title').innerHTML = typeRows(TITLE);
+      document.getElementById('type-body').innerHTML = typeRows(BODY);
+
+      /* ============================================================
+         Common patterns — UI element -> typography + color recipe
+         ============================================================ */
+      // Evidence-based recipes — each row verified against real templates / SCSS (file refs in comments).
+      // { el, use: classes to apply, s: [size, lh, weight], color: token, copy: string to copy, text, note }
+      const RECIPES = [
+        {
+          el: 'Field label',
+          use: '.form-label',
+          s: [14, 20, 600],
+          color: '--text-low',
+          text: 'Keywords',
+          note: 'Base label style (_form.scss). Some screens use <code>text-body-b5 text-medium</code> inline.',
+        },
+        {
+          el: 'Compact / grid label',
+          use: '.control-label',
+          s: [12, 16, 600],
+          color: '--text-low',
+          text: 'Threshold',
+          note: 'Most common label class in dense forms (_form.scss).',
+        },
+        {
+          el: 'Page title',
+          use: 'text-display-h5 text-medium',
+          s: [24, 32, 600],
+          color: '--text-medium',
+          text: 'Portfolio Analysis',
+          note: 'page-info / settings headers.',
+        },
+        {
+          el: 'Section heading',
+          use: '.sub-section-heading',
+          s: [16, 24, 600],
+          color: '--text-high',
+          text: 'Configuration',
+          note: 'Or <code>text-title-h7 text-high</code> inline (_common-style.scss).',
+        },
+        {
+          el: 'Card / modal title',
+          use: 'text-title-h6 text-high',
+          s: [20, 28, 600],
+          color: '--text-high',
+          text: 'Confirm delete',
+          note: 'confirmation-modal, dialogs.',
+        },
+        {
+          el: 'Body / paragraph',
+          use: 'text-body-b4 text-medium',
+          s: [14, 20, 400],
+          color: '--text-medium',
+          text: 'This dataset contains 12,400 records.',
+          note: 'Default UI body text (b4 is the most-used body level — 88 uses).',
+        },
+        {
+          el: 'Secondary / muted text',
+          use: 'text-body-b4 text-low',
+          s: [14, 20, 400],
+          color: '--text-low',
+          text: 'Last run completed 2 hours ago',
+          note: 'single-record-review and similar.',
+        },
+        {
+          el: 'Helper / caption / metadata',
+          use: 'text-body-b5 text-low',
+          s: [12, 16, 400],
+          color: '--text-low',
+          text: 'Updated 2h ago · by ada',
+          note: 'sidebar-nav, field hints.',
+        },
+        {
+          el: 'Status / chip text',
+          use: 'text-title-h9',
+          s: [12, 16, 600],
+          color: '--success-high',
+          text: 'Approved',
+          note: 'job-status-tag / status-tag. Color comes from the tag state.',
+        },
+        {
+          el: 'Link',
+          use: 'text-title-h9 text-primary-base',
+          s: [12, 16, 600],
+          color: '--primary-base',
+          text: 'View details',
+          note: 'Inline links / actions (12px). A bare text-primary-base inherits the surrounding text size; button-style links use text-title-h7.',
+        },
+        {
+          el: 'Validation error',
+          use: 'text-error-base text-body-b4',
+          s: [14, 20, 400],
+          color: '--error-base',
+          text: 'Enter a valid email address.',
+          note: 'Form validation (login, forms).',
+        },
+        {
+          el: 'Warning message',
+          use: 'text-warning-base text-body-b4',
+          s: [14, 20, 400],
+          color: '--warning-base',
+          text: 'This dataset expires in 2 days.',
+          note: 'single-record-review.',
+        },
+        {
+          el: 'Empty-state heading',
+          use: 'text-display-h5 text-medium',
+          s: [24, 32, 600],
+          color: '--text-medium',
+          text: 'No jobs yet',
+          note: 'ai-chat empty state.',
+        },
+      ];
+
+      function recipeRows() {
+        return RECIPES.map(r => {
+          const [size, lh, weight] = r.s;
+          const previewStyle = `font-family:var(--font-family-primary);font-size:${size}px;line-height:${lh}px;font-weight:${weight};color:var(${r.color})`;
+          const search = `${r.el} ${r.use} ${r.color} ${r.note}`
+            .toLowerCase()
+            .replace(/<[^>]+>/g, '');
+          return `
+            <tr data-search="${search}" title="${r.el} → ${r.use}">
+              <td><strong>${r.el}</strong></td>
+              <td><code data-copy="${r.use}" title="Copy: ${r.use}">${r.use}</code></td>
+              <td class="resolves">${size}px · ${weight} · <code data-copy="var(${r.color})">${r.color.replace('--', '')}</code></td>
+              <td><span style="${previewStyle}">${r.text}</span></td>
+              <td class="note">${r.note}</td>
+            </tr>`;
+        }).join('');
+      }
+      document.getElementById('patterns-mount').innerHTML = `
+        <table class="ref recipes">
+          <thead>
+            <tr><th>UI element</th><th>Class to apply</th><th>Resolves to</th><th>Preview</th><th>Where / notes</th></tr>
+          </thead>
+          <tbody>${recipeRows()}</tbody>
+        </table>`;
+
+      /* ============================================================
+         Spacing
+         ============================================================ */
+      // [step, px, use-for guidance, isCommon] — verified against real gap-/p-/m- usage counts.
+      const SPACES = [
+        [0, '0', 'Reset spacing (p-0 / m-0)', false],
+        [1, '2px', 'Nav micro-gaps (rarely used)', false],
+        [2, '4px', 'Tight gaps — label ↔ input, compact button groups, chip inner gap', true],
+        [3, '6px', 'Most-used gap — icon ↔ text, list items, input padding (gap-3)', true],
+        [4, '8px', 'Component padding & nav-item gaps', true],
+        [5, '12px', 'Gap between form fields, vertical content padding (.form-group, py-5)', true],
+        [6, '16px', 'Gap between cards / card gutter, section separation (mb-6)', true],
+        [7, '20px', 'Larger section gaps', false],
+        [8, '24px', 'Card body padding, page content gutter (px-8)', false],
+        [9, '32px', 'Large block padding (occasional)', false],
+        [10, '40px', 'Major section breaks (mb-10)', false],
+        [11, '48px', 'Rarely used in the app', false],
+        [12, '56px', 'Rarely used in the app', false],
+        [13, '64px', 'Rarely used in the app', false],
+        [14, '80px', 'Rarely used in the app', false],
+      ];
+      document.getElementById('spacing-mount').innerHTML =
+        `<div class="space-row space-head">
+          <div>Token</div><div>px</div><div>Gap ×4</div><div>Use for &nbsp;<span style="color:var(--primary-base)">★ = most used</span></div>
+        </div>` +
+        SPACES.map(
+          ([n, px, use, common]) => `
+        <div class="space-row" data-search="c-space-${n} ${px} ${use.toLowerCase()}" data-copy="--c-space-${n}" title="--c-space-${n} (${px}) — ${use}">
+          <div class="name mono">--c-space-${n}</div>
+          <div class="px">${px}</div>
+          <div class="blocks" style="gap:var(--c-space-${n})" title="4 blocks with ${px} gap">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="use${common ? ' common' : ''}">${use}</div>
+        </div>`,
+        ).join('');
+
+      /* ============================================================
+         Interactions: copy, theme toggle, search
+         ============================================================ */
+      const toast = document.getElementById('toast');
+      let toastTimer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 1400);
+      }
+      async function copy(text) {
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        }
+        showToast('Copied  ' + text);
+      }
+      document.addEventListener('click', e => {
+        const el = e.target.closest('[data-copy]');
+        if (el) copy(el.getAttribute('data-copy'));
+      });
+
+      // Theme toggle
+      const root = document.documentElement;
+      const tIcon = document.getElementById('themeIcon');
+      const tLabel = document.getElementById('themeLabel');
+      function applyTheme(theme) {
+        root.setAttribute('data-theme', theme);
+        const dark = theme === 'dark';
+        tIcon.textContent = dark ? '☀️' : '🌙';
+        tLabel.textContent = dark ? 'Light' : 'Dark';
+        try {
+          localStorage.setItem('cp-ds-theme', theme);
+        } catch {}
+        requestAnimationFrame(refreshValues);
+      }
+      // First load: use a saved manual choice if present, else follow the OS preference.
+      const prefersDark =
+        window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      let saved = null;
+      try {
+        saved = localStorage.getItem('cp-ds-theme');
+      } catch {}
+      applyTheme(saved || (prefersDark ? 'dark' : 'light'));
+      document.getElementById('themeToggle').addEventListener('click', () => {
+        applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      });
+
+      // Search filter across swatches, palettes, type rows, spacing rows
+      const searchInput = document.getElementById('search');
+      searchInput.addEventListener('input', () => {
+        const q = searchInput.value.trim().toLowerCase();
+        // swatches
+        document.querySelectorAll('.swatch').forEach(s => {
+          const hit = !q || (s.getAttribute('data-search') || '').includes(q);
+          s.style.display = hit ? '' : 'none';
+        });
+        // hide empty palette blocks
+        document.querySelectorAll('.palette-block').forEach(b => {
+          const anyVisible = [...b.querySelectorAll('.swatch')].some(
+            s => s.style.display !== 'none',
+          );
+          b.style.display = anyVisible ? '' : 'none';
+        });
+        // type rows, spacing rows, recipe rows
+        document
+          .querySelectorAll(
+            '[data-search].type-row, .space-row[data-search], .recipes tbody tr[data-search]',
+          )
+          .forEach(r => {
+            const hit = !q || (r.getAttribute('data-search') || '').includes(q);
+            r.style.display = hit ? '' : 'none';
+          });
+      });
+    </script>
+    <!-- Machine-readable design-system spec for AI/MCP. See also src/assets/sass/corridor/DESIGN_TOKENS.md. Generated from src/assets/sass/corridor/_design-*.scss -->
+    <script
+      type="application/json"
+      id="corridor-design-spec">
+      {
+        "palettes": {
+          "primary": {
+            "tones": {
+              "lowest": {
+                "var": "--primary-lowest",
+                "light": "rgb(240 247 255)",
+                "dark": "rgb(5 25 46)",
+                "use": "Info bg / selected tint",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--primary-lower",
+                "light": "rgb(224 239 254)",
+                "dark": "rgb(0 111 201)",
+                "use": "Hover tint / border",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--primary-low",
+                "light": "rgb(54 168 250)",
+                "dark": "rgb(12 140 233)",
+                "use": "Light tint",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--primary-base",
+                "light": "rgb(12 140 233)",
+                "dark": "rgb(54 168 250)",
+                "use": "Buttons, links, active nav, info",
+                "mostUsed": true
+              },
+              "high": {
+                "var": "--primary-high",
+                "light": "rgb(0 111 201)",
+                "dark": "rgb(224 239 254)",
+                "use": "Hover / pressed",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--primary-higher",
+                "light": "rgb(2 87 162)",
+                "dark": "rgb(240 247 255)",
+                "use": "Text on light tint",
+                "mostUsed": false
+              }
+            }
+          },
+          "secondary": {
+            "tones": {
+              "lowest": {
+                "var": "--secondary-lowest",
+                "light": "rgb(249 250 251)",
+                "dark": "rgb(55 65 81)",
+                "use": "(rarely used)",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--secondary-lower",
+                "light": "rgb(243 244 246)",
+                "dark": "rgb(75 85 99)",
+                "use": "(rarely used)",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--secondary-low",
+                "light": "rgb(209 213 219)",
+                "dark": "rgb(107 114 128)",
+                "use": "(rarely used)",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--secondary-base",
+                "light": "rgb(107 114 128)",
+                "dark": "rgb(156 163 175)",
+                "use": "Neutral text (rarely used)",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--secondary-high",
+                "light": "rgb(75 85 99)",
+                "dark": "rgb(243 244 246)",
+                "use": "(rarely used)",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--secondary-higher",
+                "light": "rgb(55 65 81)",
+                "dark": "rgb(249 250 251)",
+                "use": "(rarely used)",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-orange": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-orange-lowest",
+                "light": "rgb(255 247 237)",
+                "dark": "no-swap",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-orange-lower",
+                "light": "rgb(255 237 213)",
+                "dark": "no-swap",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-orange-low",
+                "light": "rgb(251 146 60)",
+                "dark": "no-swap",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-orange-base",
+                "light": "rgb(249 115 22)",
+                "dark": "no-swap",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-orange-high",
+                "light": "rgb(234 88 12)",
+                "dark": "no-swap",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-orange-higher",
+                "light": "rgb(194 65 12)",
+                "dark": "no-swap",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-purple": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-purple-lowest",
+                "light": "rgb(250 245 255)",
+                "dark": "rgb(126 34 206)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-purple-lower",
+                "light": "rgb(243 232 255)",
+                "dark": "rgb(147 51 234)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-purple-low",
+                "light": "rgb(192 132 252)",
+                "dark": "rgb(168 85 247)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-purple-base",
+                "light": "rgb(168 85 247)",
+                "dark": "rgb(192 132 252)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-purple-high",
+                "light": "rgb(147 51 234)",
+                "dark": "rgb(243 232 255)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-purple-higher",
+                "light": "rgb(126 34 206)",
+                "dark": "rgb(250 245 255)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-pink": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-pink-lowest",
+                "light": "rgb(253 242 248)",
+                "dark": "rgb(190 24 93)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-pink-lower",
+                "light": "rgb(252 231 243)",
+                "dark": "rgb(219 39 119)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-pink-low",
+                "light": "rgb(244 114 182)",
+                "dark": "rgb(236 72 153)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-pink-base",
+                "light": "rgb(236 72 153)",
+                "dark": "rgb(244 114 182)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-pink-high",
+                "light": "rgb(219 39 119)",
+                "dark": "rgb(252 231 243)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-pink-higher",
+                "light": "rgb(190 24 93)",
+                "dark": "rgb(253 242 248)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-teal": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-teal-lowest",
+                "light": "rgb(240 253 250)",
+                "dark": "rgb(17 94 89)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-teal-lower",
+                "light": "rgb(204 251 241)",
+                "dark": "rgb(15 118 110)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-teal-low",
+                "light": "rgb(45 212 191)",
+                "dark": "rgb(13 148 136)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-teal-base",
+                "light": "rgb(20 184 166)",
+                "dark": "rgb(45 212 191)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-teal-high",
+                "light": "rgb(13 148 136)",
+                "dark": "rgb(20 184 166)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-teal-higher",
+                "light": "rgb(15 118 110)",
+                "dark": "rgb(240 253 250)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-indigo": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-indigo-lowest",
+                "light": "rgb(238 242 255)",
+                "dark": "rgb(67 56 202)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-indigo-lower",
+                "light": "rgb(224 231 255)",
+                "dark": "rgb(79 70 229)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-indigo-low",
+                "light": "rgb(129 140 248)",
+                "dark": "rgb(99 102 241)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-indigo-base",
+                "light": "rgb(99 102 241)",
+                "dark": "rgb(129 140 248)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-indigo-high",
+                "light": "rgb(79 70 229)",
+                "dark": "rgb(224 231 255)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-indigo-higher",
+                "light": "rgb(67 56 202)",
+                "dark": "rgb(238 242 255)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-lime": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-lime-lowest",
+                "light": "rgb(247 254 231)",
+                "dark": "rgb(77 124 15)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-lime-lower",
+                "light": "rgb(236 252 203)",
+                "dark": "rgb(101 163 13)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-lime-low",
+                "light": "rgb(163 230 53)",
+                "dark": "rgb(132 204 22)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-lime-base",
+                "light": "rgb(132 204 22)",
+                "dark": "rgb(163 230 53)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-lime-high",
+                "light": "rgb(101 163 13)",
+                "dark": "rgb(236 252 203)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-lime-higher",
+                "light": "rgb(77 124 15)",
+                "dark": "rgb(247 254 231)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-fuchsia": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-fuchsia-lowest",
+                "light": "rgb(253 244 255)",
+                "dark": "rgb(126 34 206)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-fuchsia-lower",
+                "light": "rgb(243 232 255)",
+                "dark": "rgb(147 51 234)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-fuchsia-low",
+                "light": "rgb(192 132 252)",
+                "dark": "rgb(168 85 247)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-fuchsia-base",
+                "light": "rgb(168 85 247)",
+                "dark": "rgb(192 132 252)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-fuchsia-high",
+                "light": "rgb(147 51 234)",
+                "dark": "rgb(243 232 255)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-fuchsia-higher",
+                "light": "rgb(126 34 206)",
+                "dark": "rgb(253 244 255)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-cyan": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-cyan-lowest",
+                "light": "rgb(236 253 255)",
+                "dark": "rgb(14 111 144)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-cyan-lower",
+                "light": "rgb(207 248 254)",
+                "dark": "rgb(8 138 178)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-cyan-low",
+                "light": "rgb(34 203 238)",
+                "dark": "rgb(6 174 212)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-cyan-base",
+                "light": "rgb(6 174 212)",
+                "dark": "rgb(34 203 238)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-cyan-high",
+                "light": "rgb(8 138 178)",
+                "dark": "rgb(207 248 254)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-cyan-higher",
+                "light": "rgb(14 111 144)",
+                "dark": "rgb(236 253 255)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-prelude": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-prelude-lowest",
+                "light": "rgb(251 248 252)",
+                "dark": "rgb(110 76 125)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-prelude-lower",
+                "light": "rgb(244 239 248)",
+                "dark": "rgb(131 88 152)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-prelude-low",
+                "light": "rgb(205 180 219)",
+                "dark": "rgb(175 136 196)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-prelude-base",
+                "light": "rgb(175 136 196)",
+                "dark": "rgb(205 180 219)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-prelude-high",
+                "light": "rgb(153 109 176)",
+                "dark": "rgb(244 239 248)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-prelude-higher",
+                "light": "rgb(131 88 152)",
+                "dark": "rgb(153 109 176)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "accent-fuchsia-blue": {
+            "tones": {
+              "lowest": {
+                "var": "--accent-fuchsia-blue-lowest",
+                "light": "rgb(249 247 252)",
+                "dark": "rgb(44 22 60)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--accent-fuchsia-blue-lower",
+                "light": "rgb(243 238 249)",
+                "dark": "rgb(88 54 114)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--accent-fuchsia-blue-low",
+                "light": "rgb(211 191 232)",
+                "dark": "rgb(131 83 173)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--accent-fuchsia-blue-base",
+                "light": "rgb(131 83 173)",
+                "dark": "rgb(155 111 198)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--accent-fuchsia-blue-high",
+                "light": "rgb(105 64 139)",
+                "dark": "rgb(211 191 232)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              },
+              "higher": {
+                "var": "--accent-fuchsia-blue-higher",
+                "light": "rgb(88 54 114)",
+                "dark": "rgb(249 247 252)",
+                "use": "Categorical / decorative",
+                "mostUsed": false
+              }
+            }
+          },
+          "surface": {
+            "tones": {
+              "lowest": {
+                "var": "--surface-lowest",
+                "light": "rgb(255 255 255)",
+                "dark": "rgb(23 23 23)",
+                "use": "Page bg, inputs, card interiors",
+                "mostUsed": true
+              },
+              "low": {
+                "var": "--surface-low",
+                "light": "rgb(249 250 251)",
+                "dark": "rgb(20 20 20)",
+                "use": "Subtle hover bg",
+                "mostUsed": false
+              },
+              "medium": {
+                "var": "--surface-medium",
+                "light": "rgb(243 244 246)",
+                "dark": "rgb(38 38 38)",
+                "use": "Cards, tabs, hover bg",
+                "mostUsed": true
+              },
+              "high": {
+                "var": "--surface-high",
+                "light": "rgb(229 231 235)",
+                "dark": "rgb(64 64 64)",
+                "use": "Darker subtle bg",
+                "mostUsed": false
+              },
+              "highest": {
+                "var": "--surface-highest",
+                "light": "rgb(243 244 246)",
+                "dark": "rgb(64 64 64)",
+                "use": "Top interactive surface",
+                "mostUsed": false
+              },
+              "disabled": {
+                "var": "--surface-disabled",
+                "light": "rgb(243 244 246)",
+                "dark": "rgb(38 38 38)",
+                "use": "Disabled control bg",
+                "mostUsed": false
+              },
+              "contrast": {
+                "var": "--surface-contrast",
+                "light": "rgb(17 24 39)",
+                "dark": "rgb(250 250 250)",
+                "use": "Inverted surface (tooltip/scrim)",
+                "mostUsed": false
+              },
+              "static-white": {
+                "var": "--surface-static-white",
+                "light": "rgb(255 255 255)",
+                "dark": "rgb(255 255 255)",
+                "use": "White-on-colored only (never a bg)",
+                "mostUsed": false
+              }
+            }
+          },
+          "text": {
+            "tones": {
+              "low": {
+                "var": "--text-low",
+                "light": "rgb(107 114 128)",
+                "dark": "rgb(163 163 163)",
+                "use": "Labels, muted text, descriptions, placeholder",
+                "mostUsed": true
+              },
+              "medium": {
+                "var": "--text-medium",
+                "light": "rgb(31 41 55)",
+                "dark": "rgb(229 229 229)",
+                "use": "Body / paragraph text",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--text-high",
+                "light": "rgb(3 7 18)",
+                "dark": "rgb(250 250 250)",
+                "use": "Headings, key values, button labels",
+                "mostUsed": true
+              },
+              "disabled": {
+                "var": "--text-disabled",
+                "light": "rgb(156 163 175)",
+                "dark": "rgb(82 82 82)",
+                "use": "Disabled text",
+                "mostUsed": false
+              },
+              "contrast": {
+                "var": "--text-contrast",
+                "light": "rgb(249 250 251)",
+                "dark": "rgb(23 23 23)",
+                "use": "Text on inverted surface",
+                "mostUsed": false
+              },
+              "static-white": {
+                "var": "--text-static-white",
+                "light": "rgb(255 255 255)",
+                "dark": "rgb(255 255 255)",
+                "use": "Text on colored bg (buttons/badges)",
+                "mostUsed": false
+              }
+            }
+          },
+          "icon": {
+            "tones": {
+              "low": {
+                "var": "--icon-low",
+                "light": "rgb(107 114 128)",
+                "dark": "rgb(163 163 163)",
+                "use": "Inactive / secondary icons",
+                "mostUsed": false
+              },
+              "medium": {
+                "var": "--icon-medium",
+                "light": "rgb(31 41 55)",
+                "dark": "rgb(229 229 229)",
+                "use": "Default icons",
+                "mostUsed": true
+              },
+              "high": {
+                "var": "--icon-high",
+                "light": "rgb(3 7 18)",
+                "dark": "rgb(250 250 250)",
+                "use": "Active / emphasized icons",
+                "mostUsed": false
+              },
+              "disabled": {
+                "var": "--icon-disabled",
+                "light": "rgb(156 163 175)",
+                "dark": "rgb(82 82 82)",
+                "use": "Disabled icons",
+                "mostUsed": false
+              },
+              "contrast": {
+                "var": "--icon-contrast",
+                "light": "rgb(249 250 251)",
+                "dark": "rgb(23 23 23)",
+                "use": "Icons on inverted surface",
+                "mostUsed": false
+              },
+              "static-white": {
+                "var": "--icon-static-white",
+                "light": "rgb(255 255 255)",
+                "dark": "rgb(255 255 255)",
+                "use": "Icons on colored button",
+                "mostUsed": false
+              }
+            }
+          },
+          "outline": {
+            "tones": {
+              "lowest": {
+                "var": "--outline-lowest",
+                "light": "rgb(243 244 246)",
+                "dark": "rgb(38 38 38)",
+                "use": "Faint dividers",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--outline-low",
+                "light": "rgb(229 231 235)",
+                "dark": "rgb(64 64 64)",
+                "use": "Default borders (cards, inputs, dividers)",
+                "mostUsed": true
+              },
+              "medium": {
+                "var": "--outline-medium",
+                "light": "rgb(209 213 219)",
+                "dark": "rgb(82 82 82)",
+                "use": "Hover / secondary borders",
+                "mostUsed": false
+              },
+              "high": {
+                "var": "--outline-high",
+                "light": "rgb(156 163 175)",
+                "dark": "rgb(163 163 163)",
+                "use": "Emphasis / focus border",
+                "mostUsed": false
+              },
+              "highest": {
+                "var": "--outline-highest",
+                "light": "rgb(17 24 39)",
+                "dark": "rgb(229 229 229)",
+                "use": "Max-contrast border",
+                "mostUsed": false
+              }
+            }
+          },
+          "error": {
+            "tones": {
+              "lowest": {
+                "var": "--error-lowest",
+                "light": "rgb(254 242 242)",
+                "dark": "rgb(153 27 27)",
+                "use": "Tag/alert tinted bg",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--error-lower",
+                "light": "rgb(254 226 226)",
+                "dark": "rgb(185 28 28)",
+                "use": "Tag/alert border",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--error-low",
+                "light": "rgb(248 113 113)",
+                "dark": "rgb(220 38 38)",
+                "use": "Subtle accent",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--error-base",
+                "light": "rgb(220 38 38)",
+                "dark": "rgb(248 113 113)",
+                "use": "The signal: icon, dot, solid button",
+                "mostUsed": true
+              },
+              "high": {
+                "var": "--error-high",
+                "light": "rgb(185 28 28)",
+                "dark": "rgb(254 226 226)",
+                "use": "Text on tinted bg",
+                "mostUsed": false
+              },
+              "highest": {
+                "var": "--error-highest",
+                "light": "rgb(153 27 27)",
+                "dark": "rgb(254 242 242)",
+                "use": "Strong emphasis",
+                "mostUsed": false
+              }
+            }
+          },
+          "success": {
+            "tones": {
+              "lowest": {
+                "var": "--success-lowest",
+                "light": "rgb(236 253 245)",
+                "dark": "rgb(6 95 70)",
+                "use": "Tag/alert tinted bg",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--success-lower",
+                "light": "rgb(209 250 229)",
+                "dark": "rgb(4 120 87)",
+                "use": "Tag/alert border",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--success-low",
+                "light": "rgb(52 211 153)",
+                "dark": "rgb(16 185 129)",
+                "use": "Subtle accent",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--success-base",
+                "light": "rgb(16 185 129)",
+                "dark": "rgb(52 211 153)",
+                "use": "The signal: icon, dot, solid button",
+                "mostUsed": true
+              },
+              "high": {
+                "var": "--success-high",
+                "light": "rgb(4 120 87)",
+                "dark": "rgb(209 250 229)",
+                "use": "Text on tinted bg",
+                "mostUsed": false
+              },
+              "highest": {
+                "var": "--success-highest",
+                "light": "rgb(6 95 70)",
+                "dark": "rgb(236 253 245)",
+                "use": "Strong emphasis",
+                "mostUsed": false
+              }
+            }
+          },
+          "warning": {
+            "tones": {
+              "lowest": {
+                "var": "--warning-lowest",
+                "light": "rgb(252 251 234)",
+                "dark": "rgb(125 77 22)",
+                "use": "Tag/alert tinted bg",
+                "mostUsed": false
+              },
+              "lower": {
+                "var": "--warning-lower",
+                "light": "rgb(250 246 199)",
+                "dark": "rgb(188 133 18)",
+                "use": "Tag/alert border",
+                "mostUsed": false
+              },
+              "low": {
+                "var": "--warning-low",
+                "light": "rgb(234 195 37)",
+                "dark": "rgb(210 165 23)",
+                "use": "Subtle accent",
+                "mostUsed": false
+              },
+              "base": {
+                "var": "--warning-base",
+                "light": "rgb(210 165 23)",
+                "dark": "rgb(234 195 37)",
+                "use": "The signal: icon, dot, solid button",
+                "mostUsed": true
+              },
+              "high": {
+                "var": "--warning-high",
+                "light": "rgb(188 133 18)",
+                "dark": "rgb(250 246 199)",
+                "use": "Text on tinted bg",
+                "mostUsed": false
+              },
+              "highest": {
+                "var": "--warning-highest",
+                "light": "rgb(150 96 18)",
+                "dark": "rgb(252 251 234)",
+                "use": "Strong emphasis",
+                "mostUsed": false
+              }
+            }
+          }
+        },
+        "typography": [
+          {
+            "class": "text-display-h1",
+            "px": 64,
+            "lineHeight": 84,
+            "weight": 600,
+            "use": "Hero numbers / big stats"
+          },
+          {
+            "class": "text-display-h2",
+            "px": 48,
+            "lineHeight": 64,
+            "weight": 600,
+            "use": "Empty-state / marketing hero"
+          },
+          {
+            "class": "text-display-h3",
+            "px": 40,
+            "lineHeight": 56,
+            "weight": 600,
+            "use": "Large feature headline"
+          },
+          {
+            "class": "text-display-h4",
+            "px": 32,
+            "lineHeight": 44,
+            "weight": 600,
+            "use": "Section hero / KPI tile"
+          },
+          {
+            "class": "text-display-h5",
+            "px": 24,
+            "lineHeight": 32,
+            "weight": 600,
+            "use": "Small hero, page title, empty-state heading"
+          },
+          {
+            "class": "text-title-h6",
+            "px": 20,
+            "lineHeight": 28,
+            "weight": 600,
+            "use": "Page / modal title"
+          },
+          {
+            "class": "text-title-h7",
+            "px": 16,
+            "lineHeight": 24,
+            "weight": 600,
+            "use": "Section heading, card title"
+          },
+          {
+            "class": "text-title-h8",
+            "px": 14,
+            "lineHeight": 20,
+            "weight": 600,
+            "use": "Sub-headings, table column headers"
+          },
+          {
+            "class": "text-title-h9",
+            "px": 12,
+            "lineHeight": 16,
+            "weight": 600,
+            "use": "Overline, chip / status-tag text"
+          },
+          {
+            "class": "text-body-b1",
+            "px": 24,
+            "lineHeight": 32,
+            "weight": 400,
+            "use": "Lead paragraph"
+          },
+          {
+            "class": "text-body-b2",
+            "px": 20,
+            "lineHeight": 28,
+            "weight": 400,
+            "use": "Large body"
+          },
+          {
+            "class": "text-body-b3",
+            "px": 16,
+            "lineHeight": 24,
+            "weight": 400,
+            "use": "Comfortable reading body"
+          },
+          {
+            "class": "text-body-b4",
+            "px": 14,
+            "lineHeight": 20,
+            "weight": 400,
+            "use": "DEFAULT UI body text \u2014 descriptions, table cells"
+          },
+          {
+            "class": "text-body-b5",
+            "px": 12,
+            "lineHeight": 16,
+            "weight": 400,
+            "use": "Helper, caption, metadata"
+          },
+          {
+            "class": "text-body-b6",
+            "px": 10,
+            "lineHeight": 12,
+            "weight": 400,
+            "use": "Fine print"
+          }
+        ],
+        "spacing": [
+          {
+            "var": "--c-space-0",
+            "px": "0",
+            "bootstrap": "p-0/m-0/gap-0",
+            "use": "Reset",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-1",
+            "px": "2px",
+            "bootstrap": "p-1/m-1/gap-1",
+            "use": "Nav micro-gaps (rare)",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-2",
+            "px": "4px",
+            "bootstrap": "p-2/m-2/gap-2",
+            "use": "Tight gaps \u2014 label\u2194input, compact groups",
+            "mostUsed": true
+          },
+          {
+            "var": "--c-space-3",
+            "px": "6px",
+            "bootstrap": "p-3/m-3/gap-3",
+            "use": "Most-used gap \u2014 icon\u2194text, list items, input padding",
+            "mostUsed": true
+          },
+          {
+            "var": "--c-space-4",
+            "px": "8px",
+            "bootstrap": "p-4/m-4/gap-4",
+            "use": "Component padding & nav-item gaps",
+            "mostUsed": true
+          },
+          {
+            "var": "--c-space-5",
+            "px": "12px",
+            "bootstrap": "p-5/m-5/gap-5",
+            "use": "Gap between form fields, vertical content padding",
+            "mostUsed": true
+          },
+          {
+            "var": "--c-space-6",
+            "px": "16px",
+            "bootstrap": "p-6/m-6/gap-6",
+            "use": "Gap between cards / card gutter, section sep",
+            "mostUsed": true
+          },
+          {
+            "var": "--c-space-7",
+            "px": "20px",
+            "bootstrap": "p-7/m-7/gap-7",
+            "use": "Larger section gaps",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-8",
+            "px": "24px",
+            "bootstrap": "p-8/m-8/gap-8",
+            "use": "Card body padding, page content gutter",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-9",
+            "px": "32px",
+            "bootstrap": "p-9/m-9/gap-9",
+            "use": "Large block padding (occasional)",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-10",
+            "px": "40px",
+            "bootstrap": "p-10/m-10/gap-10",
+            "use": "Major section breaks",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-11",
+            "px": "48px",
+            "bootstrap": "p-11/m-11/gap-11",
+            "use": "Rarely used",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-12",
+            "px": "56px",
+            "bootstrap": "p-12/m-12/gap-12",
+            "use": "Rarely used",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-13",
+            "px": "64px",
+            "bootstrap": "p-13/m-13/gap-13",
+            "use": "Rarely used",
+            "mostUsed": false
+          },
+          {
+            "var": "--c-space-14",
+            "px": "80px",
+            "bootstrap": "p-14/m-14/gap-14",
+            "use": "Rarely used",
+            "mostUsed": false
+          }
+        ],
+        "patterns": [
+          {
+            "element": "Field label",
+            "classes": ".form-label",
+            "resolves": "14px \u00b7 600 \u00b7 text-low",
+            "note": "Base label style; some screens use text-body-b5 text-medium inline"
+          },
+          {
+            "element": "Compact / grid label",
+            "classes": ".control-label",
+            "resolves": "12px \u00b7 600 \u00b7 text-low",
+            "note": "Dense forms"
+          },
+          {
+            "element": "Page title",
+            "classes": "text-display-h5 text-medium",
+            "resolves": "24px \u00b7 600",
+            "note": "page headers"
+          },
+          {
+            "element": "Section heading",
+            "classes": ".sub-section-heading",
+            "resolves": "16px \u00b7 600 \u00b7 text-high",
+            "note": "or text-title-h7 text-high"
+          },
+          {
+            "element": "Card / modal title",
+            "classes": "text-title-h6 text-high",
+            "resolves": "20px \u00b7 600",
+            "note": "dialogs, cards"
+          },
+          {
+            "element": "Body / paragraph",
+            "classes": "text-body-b4 text-medium",
+            "resolves": "14px \u00b7 400",
+            "note": "default UI body"
+          },
+          {
+            "element": "Secondary / muted text",
+            "classes": "text-body-b4 text-low",
+            "resolves": "14px \u00b7 400",
+            "note": ""
+          },
+          {
+            "element": "Helper / caption / metadata",
+            "classes": "text-body-b5 text-low",
+            "resolves": "12px \u00b7 400",
+            "note": ""
+          },
+          {
+            "element": "Status / chip text",
+            "classes": "text-title-h9",
+            "resolves": "12px \u00b7 600",
+            "note": "color from tag state"
+          },
+          {
+            "element": "Link",
+            "classes": "text-title-h9 text-primary-base",
+            "resolves": "12px · 600 · primary-base",
+            "note": "Inline links/actions; bare text-primary-base inherits surrounding text; button-style links use text-title-h7"
+          },
+          {
+            "element": "Validation error",
+            "classes": "text-error-base text-body-b4",
+            "resolves": "14px \u00b7 400",
+            "note": "form validation"
+          },
+          {
+            "element": "Warning message",
+            "classes": "text-warning-base text-body-b4",
+            "resolves": "14px \u00b7 400",
+            "note": ""
+          },
+          {
+            "element": "Empty-state heading",
+            "classes": "text-display-h5 text-medium",
+            "resolves": "24px \u00b7 600",
+            "note": ""
+          }
+        ],
+        "utilityClasses": {
+          "generic (primary, secondary, accent-*, error, success, warning)": [
+            ".bg-<palette>-<tone>",
+            ".text-<palette>-<tone>"
+          ],
+          "surface": [".surface-<tone>  (background-color)"],
+          "text": [".text-<tone>  (color)"],
+          "icon": [".icon-<tone>  (color)"],
+          "outline": [".outline-<tone>  (border-color + 1px solid)"]
+        },
+        "rules": [
+          "Use ONLY the tokens, utility classes and component patterns in this spec. Do NOT invent new class names, colors, or spacing.",
+          "Never hardcode color (#hex, rgb(), or named like 'white'/'red'). Use var(--token) or a utility class.",
+          "Never use raw px for padding/margin/gap. Use var(--c-space-N) or Bootstrap p-/m-/gap- (same 0..14 scale).",
+          "Never use primitives ($dodger-blue-500 / --dodger-blue-500) in app code \u2014 only semantic tokens.",
+          "Dark mode is automatic via tokens; never add theme-specific hex. For dark-only tweaks, scope under [data-theme='dark'].",
+          "Text on permanently-colored backgrounds = var(--text-static-white). All other text = --text-high/medium/low.",
+          "For any UI element, pick the row in 'patterns' and reuse those exact classes. Reuse component markup verbatim.",
+          "Black drop-shadows like rgb(0 0 0 / 10%) are the only allowed non-token color."
+        ],
+        "components": {
+          "button": "<button class=\"btn btn-primary\">Save</button>  | variants: btn-outline-secondary, btn-success, btn-danger, btn-outline-danger",
+          "statusTag": "<span class=\"status-tag success\"><span class=\"dot\"></span>Approved</span>  | variants: success error warning info draft",
+          "badge": "<span class=\"badge bg-accent-purple-base text-static-white\">New</span>",
+          "alert": "<div class=\"alert error\"><span class=\"ico\">!</span><div>...</div></div>  | variants: success error warning info",
+          "field": "<label class=\"form-label\">Name</label><input class=\"form-control\" />  (add is-invalid + <div class=\"field-error\">) "
+        }
+      }
+    </script>
+  </body>
+</html>
